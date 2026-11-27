@@ -1,0 +1,10 @@
+{
+  "description": "Explore and manage the content and features presented in this web app, designed to help users find useful information and complete tasks efficiently.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

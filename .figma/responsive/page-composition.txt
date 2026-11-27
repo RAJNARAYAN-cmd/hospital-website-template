@@ -1,0 +1,520 @@
+status: exited
+stdout file: /figaro/tool-output/bash/3/stdout (57972 bytes)
+stderr file: /figaro/tool-output/bash/3/stderr (0 bytes)
+exit code: 0
+
+OUTPUT TRUNCATED: the head-and-tail previews below are INCOMPLETE; the middle is omitted. Complete output is saved at the stdout/stderr paths above. If your task depends on omitted content, you MUST use `read` on the relevant file and follow its continuation offsets through the required content before generating or changing code. Do not guess or infer omitted content from the preview. Reading with bash again can truncate again.
+
+--- stdout (head + tail; full output in file above) ---
+===== about page composition =====
+export default function AboutHospitalTablet768() {
+  return (
+    <div className="bg-white content-stretch flex flex-col items-start relative size-full" data-node-id="3:2273" data-name="About Hospital · Tablet 768">
+      <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="3:2274" data-name="Header">
+        <Header className="bg-white content-stretch flex flex-col items-start relative shrink-0 w-full" />
+      </div>
+      <div className="[word-break:break-word] bg-[#e6f1fa] content-stretch flex flex-col gap-[24px] items-start overflow-clip px-[32px] py-[56px] relative shrink-0 w-full" data-node-id="3:2276" data-name="Page intro">
+        <p className="font-['Inter:Regular'] font-normal leading-[1.5] not-italic relative shrink-0 text-[#536f7c] text-[14px] w-full whitespace-pre-wrap" data-node-id="3:2277">{`Home  /  About`}</p>
+        <p className="font-['Inter:Semi_Bold'] font-semibold leading-[1.5] not-italic relative shrink-0 text-[#0f766e] text-[12px] w-full" data-node-id="3:2278">
+          OUR STORY
+        </p>
+        <div className="font-['Manrope:SemiBold'] font-semibold leading-[0] relative shrink-0 text-[#1e6fb8] text-[44px] w-full" data-node-id="3:2279">
+          <p className="leading-[1.12] mb-0">Better care begins</p>
+          <p className="leading-[1.12]">with a shared purpose.</p>
+        </div>
+        <p className="font-['Inter:Regular'] font-normal leading-[1.5] not-italic relative shrink-0 text-[#536f7c] text-[18px] w-full" data-node-id="3:2280">
+          Get to know [Hospital Name] — our people, our approach and our commitment to every patient.
+        </p>
+      </div>
+      <div className="bg-white content-stretch flex flex-col items-start overflow-clip px-[32px] py-[56px] relative shrink-0 w-full" data-node-id="3:2281" data-name="Introduction">
+        <div className="content-stretch flex flex-col gap-[24px] items-start overflow-clip relative shrink-0 w-full" data-node-id="3:2282" data-name="Split · Introduction">
+          <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="3:2283" data-name="Our hospital image">
+            <div className="h-[460px] relative rounded-[16px] shrink-0 w-full" data-node-id="3:2284" data-name="[Hospital Image] · Our hospital">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[16px] size-full" src={imgHospitalImageOurHospital} />
+            </div>
+          </div>
+          <div className="[word-break:break-word] content-stretch flex flex-col gap-[16px] items-start overflow-clip relative shrink-0 w-full" data-node-id="3:2285" data-name="Hospital introduction">
+            <p className="font-['Inter:Semi_Bold'] font-semibold leading-[1.5] not-italic relative shrink-0 text-[#0f766e] text-[12px] w-full" data-node-id="3:2286">
+              [HOSPITAL NAME]
+            </p>
+            <div className="font-['Manrope:SemiBold'] font-semibold leading-[0] relative shrink-0 text-[#1e6fb8] text-[34px] w-full" data-node-id="3:2287">
+              <p className="leading-[1.5] mb-0">A tradition of care.</p>
+              <p className="leading-[1.5]">A future of possibilities.</p>
+            </div>
+            <p className="font-['Inter:Regular'] font-normal leading-[1.5] not-italic relative shrink-0 text-[#536f7c] text-[18px] w-full" data-node-id="3:2288">
+              [Hospital Introduction]
+            </p>
+            <p className="font-['Inter:Regular'] font-normal leading-[1.5] not-italic relative shrink-0 text-[#536f7c] text-[16px] w-full" data-node-id="3:2289">
+              Built on a belief that good healthcare should feel personal, [Hospital Name] brings specialists, technology and compassionate support together under one roof.
+            </p>
+            <p className="font-['Inter:Semi_Bold'] font-semibold leading-[1.5] not-italic relative shrink-0 text-[#0f766e] text-[12px] w-full" data-node-id="3:2290">
+              OUR JOURNEY
+            </p>
+            <div className="font-['Inter:Regular'] font-normal leading-[0] not-italic relative shrink-0 text-[#536f7c] text-[16px] w-full" data-node-id="3:2291">
+              <p className="leading-[1.5] mb-0">[Founding Year] — [Hospital History]</p>
+              <p className="leading-[1.5] mb-0">[Milestone Year] — [Hospital Milestone]</p>
+              <p className="leading-[1.5]">[Current Year] — [Latest Development]</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="bg-[#f4f7f8] content-stretch flex flex-col gap-[24px] items-start overflow-clip px-[32px] py-[56px] relative shrink-0 w-full" data-node-id="3:2292" data-name="Mission and vision">
+        <p className="[word-break:break-word] font-['Inter:Semi_Bold'] font-semibold leading-[1.5] not-italic relative shrink-0 text-[#0f766e] text-[12px] w-full" data-node-id="3:2293">
+          OUR PURPOSE
+        </p>
+        <p className="[word-break:break-word] font-['Manrope:SemiBold'] font-semibold leading-[1.5] relative shrink-0 text-[#1e6fb8] text-[34px] w-full" data-node-id="3:2294">
+          Guided by people. Driven by care.
+        </p>
+        <div className="content-start flex flex-wrap gap-[20px] items-start overflow-clip relative shrink-0 w-full" data-node-id="3:2295" data-name="Grid · Mission and vision">
+          <InformationCard className="[word-break:break-word] bg-[#d8f0ea] content-stretch flex flex-col gap-[16px] items-start leading-[1.5] p-[28px] relative rounded-[16px] shrink-0 w-[342px]" description="[Hospital Mission] · To deliver thoughtful, evidence-led care that respects every person and supports healthier communities." title="Our mission" />
+          <InformationCard className="[word-break:break-word] bg-[#d8f0ea] content-stretch flex flex-col gap-[16px] items-start leading-[1.5] p-[28px] relative rounded-[16px] shrink-0 w-[342px]" description="[Hospital Vision] · To make trusted, patient-centred healthcare more connected, accessible and reassuring." number="02" title="Our vision" />
+        </div>
+      </div>
+      <div className="bg-white content-stretch flex flex-col gap-[24px] items-start overflow-clip px-[32px] py-[56px] relative shrink-0 w-full" data-node-id="3:2298" data-name="Core values">
+        <p className="[word-break:break-word] font-['Inter:Semi_Bold'] font-semibold leading-[1.5] not-italic relative shrink-0 text-[#0f766e] text-[12px] w-full" data-node-id="3:2299">
+          WHAT WE STAND FOR
+        </p>
+        <p className="[word-break:break-word] font-['Manrope:SemiBold'] font-semibold leading-[1.5] relative shrink-0 text-[#1e6fb8] text-[34px] w-full" data-node-id="3:2300">
+          Values that shape every interaction.
+        </p>
+        <div className="content-start flex flex-wrap gap-[20px] items-start overflow-clip relative shrink-0 w-full" data-node-id="3:2301" data-name="Grid · Core values">
+          <InformationCard className="[word-break:break-word] bg-[#d8f0ea] content-stretch flex flex-col gap-[16px] items-start leading-[1.5] p-[28px] relative rounded-[16px] shrink-0 w-[342px]" description="Listening with empathy and treating every person with dignity." title="Compassion" />
+          <InformationCard className="[word-break:break-word] bg-[#d8f0ea] content-stretch flex flex-col gap-[16px] items-start leading-[1.5] p-[28px] relative rounded-[16px] shrink-0 w-[342px]" description="Clear information, responsible decisions and transparent care." number="02" title="Integrity" />
+          <InformationCard className="[word-break:break-word] bg-[#d8f0ea] content-stretch flex flex-col gap-[16px] items-start leading-[1.5] p-[28px] relative rounded-[16px] shrink-0 w-[342px]" description="A commitment to learning, collaboration and better care." number="03" title="Excellence" />
+        </div>
+      </div>
+      <div className="bg-[#e6f1fa] content-stretch flex flex-col gap-[24px] items-start overflow-clip px-[32px] py-[56px] relative shrink-0 w-full" data-node-id="3:2305" data-name="Medical excellence">
+        <p className="[word-break:break-word] font-['Inter:Semi_Bold'] font-semibold leading-[1.5] not-italic relative shrink-0 text-[#0f766e] text-[12px] w-full" data-node-id="3:2306">
+          MEDICAL EXCELLENCE
+        </p>
+        <p className="[word-break:break-word] font-['Manrope:SemiBold'] font-semibold leading-[1.5] relative shrink-0 text-[#1e6fb8] text-[34px] w-full" data-node-id="3:2307">
+          Progress with a purpose.
+        </p>
+        <p className="[word-break:break-word] font-['Inter:Regular'] font-normal leading-[1.5] not-italic relative shrink-0 text-[#536f7c] text-[18px] w-full" data-node-id="3:2308">
+          Our approach connects specialist expertise, modern diagnostics and a culture of continuous improvement.
+        </p>
+        <div className="content-start flex flex-wrap gap-[20px] items-start overflow-clip relative shrink-0 w-full" data-node-id="3:2309" data-name="Grid · Achievements">
+          <InformationCard className="[word-break:break-word] bg-[#d8f0ea] content-stretch flex flex-col gap-[16px] items-start leading-[1.5] p-[28px] relative rounded-[16px] shrink-0 w-[342px]" description="[Accrediting Body] · [Year] · Replace with verified accreditation details." number="✚" title="[Accreditation]" />
+          <InformationCard className="[word-break:break-word] bg-[#d8f0ea] content-stretch flex flex-col gap-[16px] items-start leading-[1.5] p-[28px] relative rounded-[16px] shrink-0 w-[342px]" description="[Achievement Description] · Replace with approved milestones and awards." number="↗" title="[Hospital Achievement]" />
+          <InformationCard className="[word-break:break-word] bg-[#d8f0ea] content-stretch flex flex-col gap-[16px] items-start leading-[1.5] p-[28px] relative rounded-[16px] shrink-0 w-[342px]" description="[Quality Initiative] · Describe your hospital’s approach to safer, coordinated care." number="✓" title="Patient safety" />
+        </div>
+      </div>
+      <div className="bg-white content-stretch flex flex-col gap-[24px] items-start overflow-clip px-[32px] py-[56px] relative shrink-0 w-full" data-node-id="3:2313" data-name="Leadership">
+        <p className="[word-break:break-word] font-['Inter:Semi_Bold'] font-semibold leading-[1.5] not-italic relative shrink-0 text-[#0f766e] text-[12px] w-full" data-node-id="3:2314">
+          OUR LEADERSHIP
+        </p>
+        <p className="[word-break:break-word] font-['Manrope:SemiBold'] font-semibold leading-[1.5] relative shrink-0 text-[#1e6fb8] text-[34px] w-full" data-node-id="3:2315">
+          People who lead with purpose.
+        </p>
+        <p className="[word-break:break-word] font-['Inter:Regular'] font-normal leading-[1.5] not-italic relative shrink-0 text-[#536f7c] text-[18px] w-full" data-node-id="3:2316">
+          [Leadership Introduction] · Replace with approved leadership profiles.
+        </p>
+        <div className="content-start flex flex-wrap gap-[20px] items-start overflow-clip relative shrink-0 w-full" data-node-id="3:2317" data-name="Grid · Leadership team">
+          <div className="bg-[#f4f7f8] content-stretch flex flex-col items-start overflow-clip relative rounded-[16px] shrink-0 w-[342px]" data-node-id="3:2318" data-name="[Leader Name] · Leadership profile">
+            <div className="h-[300px] relative rounded-[16px] shrink-0 w-full" data-node-id="3:2319" data-name="[Leadership Photograph]">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[16px] size-full" src={imgLeadershipPhotograph} />
+            </div>
+            <div className="[word-break:break-word] content-stretch flex flex-col gap-[12px] items-start leading-[1.5] overflow-clip p-[24px] relative shrink-0 w-full" data-node-id="3:2320" data-name="Leadership biography">
+              <p className="font-['Manrope:SemiBold'] font-semibold relative shrink-0 text-[#153a4b] text-[24px] w-full" data-node-id="3:2321">
+                [Leader Name]
+              </p>
+              <p className="font-['Inter:Regular'] font-normal not-italic relative shrink-0 text-[#1e6fb8] text-[14px] w-full" data-node-id="3:2322">
+                [Leadership Role]
+              </p>
+              <p className="font-['Inter:Regular'] font-normal not-italic relative shrink-0 text-[#536f7c] text-[16px] w-full" data-node-id="3:2323">
+                [Leadership Biography] · A short introduction to experience, responsibilities and approach to patient care.
+              </p>
+            </div>
+          </div>
+          <div className="bg-[#f4f7f8] content-stretch flex flex-col items-start overflow-clip relative rounded-[16px] shrink-0 w-[342px]" data-node-id="3:2324" data-name="[Leader Name] · Leadership profile">
+            <div className="h-[300px] relative rounded-[16px] shrink-0 w-full" data-node-id="3:2325" data-name="[Leadership Photograph]">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[16px] size-full" src={imgLeadershipPhotograph1} />
+            </div>
+            <div className="[word-break:break-word] content-stretch flex flex-col gap-[12px] items-start leading-[1.5] overflow-clip p-[24px] relative shrink-0 w-full" data-node-id="3:2326" data-name="Leadership biography">
+              <p className="font-['Manrope:SemiBold'] font-semibold relative shrink-0 text-[#153a4b] text-[24px] w-full" data-node-id="3:2327">
+                [Leader Name]
+              </p>
+              <p className="font-['Inter:Regular'] font-normal not-italic relative shrink-0 text-[#1e6fb8] text-[14px] w-full" data-node-id="3:2328">
+                [Leadership Role]
+              </p>
+              <p className="font-['Inter:Regular'] font-normal not-italic relative shrink-0 text-[#536f7c] text-[16px] w-full" data-node-id="3:2329">
+                [Leadership Biography] · A short introduction to experience, responsibilities and approach to patient care.
+              </p>
+            </div>
+          </div>
+          <div className="bg-[#f4f7f8] content-stretch flex flex-col items-start overflow-clip relative rounded-[16px] shrink-0 w-[342px]" data-node-id="3:2330" data-name="[Leader Name] · Leadership profile">
+            <div className="h-[300px] relative rounded-[16px] shrink-0 w-full" data-node-id="3:2331" data-name="[Leadership Photograph]">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[16px] size-full" src={imgLeadershipPhotograph2} />
+            </div>
+            <div className="[word-break:break-word] content-stretch flex flex-col gap-[12px] items-start leading-[1.5] overflow-clip p-[24px] relative shrink-0 w-full" data-node-id="3:2332" data-name="Leadership biography">
+              <p className="font-['Manrope:SemiBold'] font-semibold relative shrink-0 text-[#153a4b] text-[24px] w-full" data-node-id="3:2333">
+                [Leader Name]
+              </p>
+              <p className="font-['Inter:Regular'] font-normal not-italic relative shrink-0 text-[#1e6fb8] text-[14px] w-full" data-node-id="3:2334">
+                [Leadership Role]
+              </p>
+              <p className="font-['Inter:Regular'] font-normal not-italic relative shrink-0 text-[#536f7c] text-[16px] w-full" data-node-id="3:2335">
+                [Leadership Biography] · A short introduction to experience, responsibilities and approach to patient care.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="3:2336" data-name="Appointment CTA">
+        <AppointmentCta className="bg-white content-stretch flex flex-col items-start p-[32px] relative shrink-0 w-full" />
+      </div>
+      <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="3:2338" data-name="Footer">
+        <Footer className="[word-break:break-word] bg-[#153a4b] content-stretch flex flex-col gap-[40px] items-start px-[32px] py-[48px] relative shrink-0 w-full" />
+      </div>
+    </div>
+  );
+}
+===== departments page composition =====
+export default function DepartmentsTablet768() {
+  return (
+    <div className="bg-white content-stretch flex flex-col items-start relative size-full" data-node-id="3:2599" data-name="Departments · Tablet 768">
+      <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="3:2600" data-name="Header">
+        <Header className="bg-white content-stretch flex flex-col items-start relative shrink-0 w-full" />
+      </div>
+      <div className="[word-break:break-word] bg-[#e6f1fa] content-stretch flex flex-col gap-[24px] items-start overflow-clip px-[32px] py-[56px] relative shrink-0 w-full" data-node-id="3:2602" data-name="Page intro">
+        <p className="font-['Inter:Regular'] font-normal leading-[1.5] not-italic relative shrink-0 text-[#536f7c] text-[14px] w-full whitespace-pre-wrap" data-node-id="3:2603">{`Home  /  Departments`}</p>
+        <p className="font-['Inter:Semi_Bold'] font-semibold leading-[1.5] not-italic relative shrink-0 text-[#0f766e] text-[12px] w-full" data-node-id="3:2604">
+          SPECIALIST CARE
+        </p>
+        <div className="font-['Manrope:SemiBold'] font-semibold leading-[0] relative shrink-0 text-[#1e6fb8] text-[44px] w-full" data-node-id="3:2605">
+          <p className="leading-[1.12] mb-0">Expertise for every</p>
+          <p className="leading-[1.12]">stage of life.</p>
+        </div>
+        <p className="font-['Inter:Regular'] font-normal leading-[1.5] not-italic relative shrink-0 text-[#536f7c] text-[18px] w-full" data-node-id="3:2606">
+          Explore our medical departments and find the right team for your health needs.
+        </p>
+      </div>
+      <div className="bg-white content-stretch flex flex-col gap-[24px] items-start overflow-clip px-[32px] py-[56px] relative shrink-0 w-full" data-node-id="3:2607" data-name="Department directory">
+        <div className="bg-[#f4f7f8] content-stretch flex flex-col gap-[24px] items-start overflow-clip p-[24px] relative shrink-0 w-full" data-node-id="3:2608" data-name="Split · Department search">
+          <InputField className="content-stretch flex flex-col gap-[8px] items-start relative shrink-0 w-full" helper="Find the right expertise for your needs." label="Search departments" value="Search by department or condition" />
+          <Button className="border border-[#d8e5eb] border-solid content-stretch drop-shadow-[0px_8px_10px_rgba(26,77,115,0.09)] flex items-start p-[16px] relative rounded-[10px] shrink-0 w-full" label="Search departments  ↗" style="Secondary" />
+        </div>
+        <p className="[word-break:break-word] font-['Inter:Regular'] font-normal leading-[1.5] not-italic relative shrink-0 text-[#536f7c] text-[14px] w-full whitespace-pre-wrap" data-node-id="3:2611">{`9 departments  ·  Sample specialities — fully editable`}</p>
+        <div className="content-start flex flex-wrap gap-[20px] items-start overflow-clip relative shrink-0 w-full" data-node-id="3:2612" data-name="Grid · All departments">
+          <DepartmentCard className="border border-[#d8e5eb] border-solid content-stretch drop-shadow-[0px_8px_10px_rgba(26,77,115,0.09)] flex flex-col gap-[16px] items-start p-[28px] relative rounded-[16px] shrink-0 w-[342px]" description="Prevention, diagnosis and personalised treatment for heart and vascular conditions." title="Cardiology" />
+          <DepartmentCard className="border border-[#d8e5eb] border-solid content-stretch drop-shadow-[0px_8px_10px_rgba(26,77,115,0.09)] flex flex-col gap-[16px] items-start p-[28px] relative rounded-[16px] shrink-0 w-[342px]" description="Specialist care for conditions of the brain, spine and nervous system." title="Neurology" />
+          <DepartmentCard className="border border-[#d8e5eb] border-solid content-stretch drop-shadow-[0px_8px_10px_rgba(26,77,115,0.09)] flex flex-col gap-[16px] items-start p-[28px] relative rounded-[16px] shrink-0 w-[342px]" description="Assessment, treatment and rehabilitation for bones, joints and movement." title="Orthopaedics" />
+          <DepartmentCard className="border border-[#d8e5eb] border-solid content-stretch drop-shadow-[0px_8px_10px_rgba(26,77,115,0.09)] flex flex-col gap-[16px] items-start p-[28px] relative rounded-[16px] shrink-0 w-[342px]" description="Gentle, age-appropriate care for infants, children and adolescents." title="Paediatrics" />
+          <DepartmentCard className="border border-[#d8e5eb] border-solid content-stretch drop-shadow-[0px_8px_10px_rgba(26,77,115,0.09)] flex flex-col gap-[16px] items-start p-[28px] relative rounded-[16px] shrink-0 w-[342px]" description="Expert support for skin, hair and nail health at every life stage." title="Dermatology" />
+          <DepartmentCard className="border border-[#d8e5eb] border-solid content-stretch drop-shadow-[0px_8px_10px_rgba(26,77,115,0.09)] flex flex-col gap-[16px] items-start p-[28px] relative rounded-[16px] shrink-0 w-[342px]" description="Coordinated support and treatment planning for people facing cancer." title="Oncology" />
+          <DepartmentCard className="border border-[#d8e5eb] border-solid content-stretch drop-shadow-[0px_8px_10px_rgba(26,77,115,0.09)] flex flex-col gap-[16px] items-start p-[28px] relative rounded-[16px] shrink-0 w-[342px]" description="Respectful, personalised care for women’s health and wellbeing." title="Gynaecology" />
+          <DepartmentCard className="border border-[#d8e5eb] border-solid content-stretch drop-shadow-[0px_8px_10px_rgba(26,77,115,0.09)] flex flex-col gap-[16px] items-start p-[28px] relative rounded-[16px] shrink-0 w-[342px]" description="Comprehensive care for everyday concerns and ongoing health conditions." title="General Medicine" />
+          <DepartmentCard className="border border-[#d8e5eb] border-solid content-stretch drop-shadow-[0px_8px_10px_rgba(26,77,115,0.09)] flex flex-col gap-[16px] items-start p-[28px] relative rounded-[16px] shrink-0 w-[342px]" description="Timely assessment and urgent care when immediate medical help is needed." title="Emergency Medicine" />
+        </div>
+      </div>
+      <div className="bg-[#e6f1fa] content-stretch flex flex-col items-start overflow-clip px-[32px] py-[56px] relative shrink-0 w-full" data-node-id="3:2622" data-name="Care guidance">
+        <div className="content-stretch flex flex-col gap-[24px] items-start overflow-clip relative shrink-0 w-full" data-node-id="3:2623" data-name="Split · Care guidance">
+          <div className="[word-break:break-word] content-stretch flex flex-col gap-[16px] items-start leading-[1.5] overflow-clip relative shrink-0 w-full" data-node-id="3:2624" data-name="Care guidance copy">
+            <p className="font-['Inter:Semi_Bold'] font-semibold not-italic relative shrink-0 text-[#0f766e] text-[12px] w-full" data-node-id="3:2625">
+              NOT SURE WHERE TO START?
+            </p>
+            <p className="font-['Manrope:SemiBold'] font-semibold relative shrink-0 text-[#1e6fb8] text-[34px] w-full" data-node-id="3:2626">
+              We can help you find your next step.
+            </p>
+            <p className="font-['Inter:Regular'] font-normal not-italic relative shrink-0 text-[#536f7c] text-[18px] w-full" data-node-id="3:2627">
+              Share your concern with our care team. We will guide you towards the right department or specialist.
+            </p>
+          </div>
+          <EmergencyInformation className="[word-break:break-word] bg-[#d8f0ea] content-stretch flex flex-col gap-[12px] items-start leading-[1.5] p-[28px] relative rounded-[16px] shrink-0 w-full" />
+        </div>
+      </div>
+      <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="3:2629" data-name="Appointment CTA">
+        <AppointmentCta className="bg-white content-stretch flex flex-col items-start p-[32px] relative shrink-0 w-full" />
+      </div>
+      <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="3:2631" data-name="Footer">
+        <Footer className="[word-break:break-word] bg-[#153a4b] content-stretch flex flex-col gap-[40px] items-start px-[32px] py-[48px] relative shrink-0 w-full" />
+      </div>
+    </div>
+  );
+}
+===== doctors page composition =====
+export default function DoctorsTablet768() {
+  return (
+    <div className="bg-white content-stretch flex flex-col items-start relative size-full" data-node-id="3:2919" data-name="Doctors · Tablet 768">
+      <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="3:2920" data-name="Header">
+        <Header className="bg-white content-stretch flex flex-col items-start relative shrink-0 w-full" />
+      </div>
+      <div className="[word-break:break-word] bg-[#e6f1fa] content-stretch flex flex-col gap-[24px] items-start overflow-clip px-[32px] py-[56px] relative shrink-0 w-full" data-node-id="3:2922" data-name="Page intro">
+        <p className="font-['Inter:Regular'] font-normal leading-[1.5] not-italic relative shrink-0 text-[#536f7c] text-[14px] w-full whitespace-pre-wrap" data-node-id="3:2923">{`Home  /  Doctors`}</p>
+        <p className="font-['Inter:Semi_Bold'] font-semibold leading-[1.5] not-italic relative shrink-0 text-[#0f766e] 
+
+[truncated: omitted lines 236-296 (6842 bytes, bytes 25566-32407)]
+
+uest an appointment with [Hospital Name]. Our care team will help confirm your visit.
+        </p>
+      </div>
+      <div className="bg-[#f4f7f8] content-stretch flex flex-col items-start overflow-clip px-[32px] py-[56px] relative shrink-0 w-full" data-node-id="3:3283" data-name="Appointment form">
+        <div className="content-stretch flex flex-col gap-[24px] items-start overflow-clip relative shrink-0 w-full" data-node-id="3:3284" data-name="Split · Appointment booking">
+          <AppointmentForm className="bg-white border border-[#d8e5eb] border-solid content-stretch flex flex-col gap-[24px] items-start p-[32px] relative rounded-[20px] shrink-0 w-full" />
+          <div className="content-stretch flex flex-col gap-[24px] items-start overflow-clip relative shrink-0 w-full" data-node-id="3:3286" data-name="Appointment support">
+            <EmergencyInformation className="[word-break:break-word] bg-[#d8f0ea] content-stretch flex flex-col gap-[12px] items-start leading-[1.5] p-[28px] relative rounded-[16px] shrink-0 w-full" />
+            <div className="[word-break:break-word] bg-white content-stretch flex flex-col gap-[24px] items-start leading-[1.5] overflow-clip p-[28px] relative rounded-[16px] shrink-0 w-full" data-node-id="3:3288" data-name="What happens next">
+              <p className="font-['Manrope:SemiBold'] font-semibold relative shrink-0 text-[#1e6fb8] text-[24px] w-full" data-node-id="3:3289">
+                A simpler path to care.
+              </p>
+              <p className="font-['Inter:Semi_Bold'] font-semibold not-italic relative shrink-0 text-[#1e6fb8] text-[14px] w-full whitespace-pre-wrap" data-node-id="3:3290">{`01  Share your preferences`}</p>
+              <p className="font-['Inter:Regular'] font-normal not-italic relative shrink-0 text-[#536f7c] text-[16px] w-full" data-node-id="3:3291">
+                Choose the department, doctor and date that work for you.
+              </p>
+              <p className="font-['Inter:Semi_Bold'] font-semibold not-italic relative shrink-0 text-[#1e6fb8] text-[14px] w-full whitespace-pre-wrap" data-node-id="3:3292">{`02  Hear from our team`}</p>
+              <p className="font-['Inter:Regular'] font-normal not-italic relative shrink-0 text-[#536f7c] text-[16px] w-full" data-node-id="3:3293">
+                We will contact you at [Phone Number] to discuss availability.
+              </p>
+              <p className="font-['Inter:Semi_Bold'] font-semibold not-italic relative shrink-0 text-[#1e6fb8] text-[14px] w-full whitespace-pre-wrap" data-node-id="3:3294">{`03  Visit with confidence`}</p>
+              <p className="font-['Inter:Regular'] font-normal not-italic relative shrink-0 text-[#536f7c] text-[16px] w-full" data-node-id="3:3295">
+                Receive confirmation and any helpful preparation guidance.
+              </p>
+            </div>
+            <div className="[word-break:break-word] bg-[#e6f1fa] content-stretch flex flex-col gap-[16px] items-start overflow-clip p-[28px] relative rounded-[16px] shrink-0 w-full" data-node-id="3:3296" data-name="Need appointment help?">
+              <p className="font-['Manrope:SemiBold'] font-semibold leading-[1.5] relative shrink-0 text-[#153a4b] text-[24px] w-full" data-node-id="3:3297">
+                Prefer to speak to someone?
+              </p>
+              <div className="font-['Inter:Regular'] font-normal leading-[0] not-italic relative shrink-0 text-[#536f7c] text-[16px] w-full" data-node-id="3:3298">
+                <p className="leading-[1.5] mb-0">[Contact Number]</p>
+                <p className="leading-[1.5] mb-0">[Email Address]</p>
+                <p className="leading-[1.5]">[Working Hours]</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="bg-white content-stretch flex flex-col gap-[24px] items-start overflow-clip px-[32px] py-[56px] relative shrink-0 w-full" data-node-id="3:3299" data-name="Booking guidance">
+        <p className="[word-break:break-word] font-['Inter:Semi_Bold'] font-semibold leading-[1.5] not-italic relative shrink-0 text-[#0f766e] text-[12px] w-full" data-node-id="3:3300">
+          APPOINTMENT REQUEST STATES
+        </p>
+        <p className="[word-break:break-word] font-['Manrope:SemiBold'] font-semibold leading-[1.5] relative shrink-0 text-[#1e6fb8] text-[34px] w-full" data-node-id="3:3301">
+          Clear feedback at every step.
+        </p>
+        <p className="[word-break:break-word] font-['Inter:Regular'] font-normal leading-[1.5] not-italic relative shrink-0 text-[#536f7c] text-[16px] w-full" data-node-id="3:3302">
+          Presentation states · Validation → Review → Request received. No appointment is confirmed until the hospital team contacts the patient.
+        </p>
+        <div className="content-start flex flex-wrap gap-[20px] items-start overflow-clip relative shrink-0 w-full" data-node-id="3:3303" data-name="Grid · Booking states">
+          <AppointmentFeedback className="bg-white border border-[#d8e5eb] border-solid content-stretch flex flex-col gap-[20px] items-start p-[28px] relative rounded-[20px] shrink-0 w-[342px]" />
+          <AppointmentFeedback className="bg-white border border-[#d8e5eb] border-solid content-stretch flex flex-col gap-[20px] items-start p-[28px] relative rounded-[20px] shrink-0 w-[342px]" state="Confirmation" />
+          <AppointmentFeedback className="bg-[#d8f0ea] border border-[#d8e5eb] border-solid content-stretch flex flex-col gap-[20px] items-start p-[28px] relative rounded-[20px] shrink-0 w-[342px]" state="Success" />
+        </div>
+      </div>
+      <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="3:3307" data-name="Footer">
+        <Footer className="[word-break:break-word] bg-[#153a4b] content-stretch flex flex-col gap-[40px] items-start px-[32px] py-[48px] relative shrink-0 w-full" />
+      </div>
+    </div>
+  );
+}
+===== facilities page composition =====
+export default function FacilitiesTablet768() {
+  return (
+    <div className="bg-white content-stretch flex flex-col items-start relative size-full" data-node-id="3:3738" data-name="Facilities · Tablet 768">
+      <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="3:3739" data-name="Header">
+        <Header className="bg-white content-stretch flex flex-col items-start relative shrink-0 w-full" />
+      </div>
+      <div className="[word-break:break-word] bg-[#e6f1fa] content-stretch flex flex-col gap-[24px] items-start overflow-clip px-[32px] py-[56px] relative shrink-0 w-full" data-node-id="3:3741" data-name="Page intro">
+        <p className="font-['Inter:Regular'] font-normal leading-[1.5] not-italic relative shrink-0 text-[#536f7c] text-[14px] w-full whitespace-pre-wrap" data-node-id="3:3742">{`Home  /  Facilities`}</p>
+        <p className="font-['Inter:Semi_Bold'] font-semibold leading-[1.5] not-italic relative shrink-0 text-[#0f766e] text-[12px] w-full" data-node-id="3:3743">
+          SPACES DESIGNED FOR CARE
+        </p>
+        <div className="font-['Manrope:SemiBold'] font-semibold leading-[0] relative shrink-0 text-[#1e6fb8] text-[44px] w-full" data-node-id="3:3744">
+          <p className="leading-[1.12] mb-0">Advanced facilities.</p>
+          <p className="leading-[1.12]">A reassuring environment.</p>
+        </div>
+        <p className="font-['Inter:Regular'] font-normal leading-[1.5] not-italic relative shrink-0 text-[#536f7c] text-[18px] w-full" data-node-id="3:3745">
+          Discover thoughtfully designed spaces that support safer treatment and a more comfortable recovery.
+        </p>
+      </div>
+      <div className="bg-white content-stretch flex flex-col items-start overflow-clip px-[32px] py-[56px] relative shrink-0 w-full" data-node-id="3:3746" data-name="Infrastructure hero">
+        <div className="content-stretch flex flex-col gap-[24px] items-start overflow-clip relative shrink-0 w-full" data-node-id="3:3747" data-name="Split · Advanced diagnostics">
+          <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="3:3748" data-name="Diagnostic suite">
+            <div className="h-[460px] relative rounded-[20px] shrink-0 w-full" data-node-id="3:3749" data-name="[Hospital Image] · Diagnostic suite">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[20px] size-full" src={imgHospitalImageDiagnosticSuite} />
+            </div>
+          </div>
+          <div className="[word-break:break-word] content-stretch flex flex-col gap-[24px] items-start overflow-clip relative shrink-0 w-full" data-node-id="3:3750" data-name="Technology introduction">
+            <p className="font-['Inter:Semi_Bold'] font-semibold leading-[1.5] not-italic relative shrink-0 text-[#0f766e] text-[12px] w-full" data-node-id="3:3751">
+              TECHNOLOGY WITH PURPOSE
+            </p>
+            <div className="font-['Manrope:SemiBold'] font-semibold leading-[0] relative shrink-0 text-[#1e6fb8] text-[34px] w-full" data-node-id="3:3752">
+              <p className="leading-[1.5] mb-0">Equipped for care.</p>
+              <p className="leading-[1.5]">Designed for people.</p>
+            </div>
+            <p className="font-['Inter:Regular'] font-normal leading-[1.5] not-italic relative shrink-0 text-[#536f7c] text-[18px] w-full" data-node-id="3:3753">
+              [Facilities Introduction] · Modern equipment and carefully planned spaces help our teams deliver coordinated, attentive care.
+            </p>
+            <div className="font-['Inter:Regular'] font-normal leading-[0] not-italic relative shrink-0 text-[#536f7c] text-[16px] w-full" data-node-id="3:3754">
+              <p className="leading-[1.5] mb-0">[Equipment Name]</p>
+              <p className="leading-[1.5] mb-0">[Technology or Facility Highlight]</p>
+              <p className="leading-[1.5]">[Patient Benefit]</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="bg-[#f4f7f8] content-stretch flex flex-col gap-[24px] items-start overflow-clip px-[32px] py-[56px] relative shrink-0 w-full" data-node-id="3:3755" data-name="Facility grid">
+        <p className="[word-break:break-word] font-['Inter:Semi_Bold'] font-semibold leading-[1.5] not-italic relative shrink-0 text-[#0f766e] text-[12px] w-full" data-node-id="3:3756">
+          OUR FACILITIES
+        </p>
+        <p className="[word-break:break-word] font-['Manrope:SemiBold'] font-semibold leading-[1.5] relative shrink-0 text-[#1e6fb8] text-[34px] w-full" data-node-id="3:3757">
+          Everything around your wellbeing.
+        </p>
+        <p className="[word-break:break-word] font-['Inter:Regular'] font-normal leading-[1.5] not-italic relative shrink-0 text-[#536f7c] text-[18px] w-full" data-node-id="3:3758">
+          Replace the sample facility descriptions with services available at [Hospital Name].
+        </p>
+        <div className="content-start flex flex-wrap gap-[20px] items-start overflow-clip relative shrink-0 w-full" data-node-id="3:3759" data-name="Grid · Hospital facilities">
+          <InformationCard className="[word-break:break-word] bg-[#d8f0ea] content-stretch flex flex-col gap-[16px] items-start leading-[1.5] p-[28px] relative rounded-[16px] shrink-0 w-[342px]" description="[Equipment Details] · Technology supporting precise assessment and informed treatment." title="Advanced equipment" />
+          <InformationCard className="[word-break:break-word] bg-[#d8f0ea] content-stretch flex flex-col gap-[16px] items-start leading-[1.5] p-[28px] relative rounded-[16px] shrink-0 w-[342px]" description="[Theatre Details] · Purpose-designed surgical spaces and coordinated specialist teams." number="02" title="Operation theatres" />
+          <InformationCard className="[word-break:break-word] bg-[#d8f0ea] content-stretch flex flex-col gap-[16px] items-start leading-[1.5] p-[28px] relative rounded-[16px] shrink-0 w-[342px]" description="[Laboratory Details] · Integrated testing to support timely clinical decisions." number="03" title="Diagnostic laboratories" />
+          <InformationCard className="[word-break:break-word] bg-[#d8f0ea] content-stretch flex flex-col gap-[16px] items-start leading-[1.5] p-[28px] relative rounded-[16px] shrink-0 w-[342px]" description="[ICU Details] · Dedicated monitoring and specialist support for critical care." number="04" title="Intensive care units" />
+          <InformationCard className="[word-break:break-word] bg-[#d8f0ea] content-stretch flex flex-col gap-[16px] items-start leading-[1.5] p-[28px] relative rounded-[16px] shrink-0 w-[342px]" description="[Room Details] · Comfortable, considered spaces for rest and recovery." number="05" title="Patient rooms" />
+          <InformationCard className="[word-break:break-word] bg-[#d8f0ea] content-stretch flex flex-col gap-[16px] items-start leading-[1.5] p-[28px] relative rounded-[16px] shrink-0 w-[342px]" description="[Emergency Details] · Urgent assessment and support when care cannot wait." number="06" title="Emergency facilities" />
+          <InformationCard className="[word-break:break-word] bg-[#d8f0ea] content-stretch flex flex-col gap-[16px] items-start leading-[1.5] p-[28px] relative rounded-[16px] shrink-0 w-[342px]" description="[Pharmacy Details] · Convenient access to prescribed medicines and guidance." number="07" title="Pharmacy" />
+        </div>
+      </div>
+      <div className="bg-white content-stretch flex flex-col gap-[24px] items-start overflow-clip px-[32px] py-[56px] relative shrink-0 w-full" data-node-id="3:3767" data-name="Infrastructure gallery">
+        <p className="[word-break:break-word] font-['Inter:Semi_Bold'] font-semibold leading-[1.5] not-italic relative shrink-0 text-[#0f766e] text-[12px] w-full" data-node-id="3:3768">
+          A CLOSER LOOK
+        </p>
+        <p className="[word-break:break-word] font-['Manrope:SemiBold'] font-semibold leading-[1.5] relative shrink-0 text-[#1e6fb8] text-[34px] w-full" data-node-id="3:3769">
+          Spaces that support better care.
+        </p>
+        <p className="[word-break:break-word] font-['Inter:Regular'] font-normal leading-[1.5] not-italic relative shrink-0 text-[#536f7c] text-[18px] w-full" data-node-id="3:3770">
+          [Hospital Image] · Replace all demonstration photography with client-approved images.
+        </p>
+        <div className="content-start flex flex-wrap gap-[20px] items-start overflow-clip relative shrink-0 w-full" data-node-id="3:3771" data-name="Grid · Infrastructure photographs">
+          <div className="content-stretch flex flex-col gap-[16px] items-start overflow-clip relative shrink-0 w-[342px]" data-node-id="3:3772" data-name="[Hospital Reception]">
+            <div className="h-[320px] relative rounded-[20px] shrink-0 w-full" data-node-id="3:3773" data-name="[Hospital Image] · [Hospital Reception]">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[20px] size-full" src={imgHospitalImageHospitalReception} />
+            </div>
+            <p className="[word-break:break-word] font-['Manrope:SemiBold'] font-semibold leading-[1.5] relative shrink-0 text-[#153a4b] text-[24px] w-full" data-node-id="3:3774">
+              [Hospital Reception]
+            </p>
+            <p className="[word-break:break-word] font-['Inter:Regular'] font-normal leading-[1.5] not-italic relative shrink-0 text-[#536f7c] text-[14px] w-full" data-node-id="3:3775">
+              [Facility Description]
+            </p>
+          </div>
+          <div className="content-stretch flex flex-col gap-[16px] items-start overflow-clip relative shrink-0 w-[342px]" data-node-id="3:3776" data-name="[Patient Room]">
+            <div className="h-[320px] relative rounded-[20px] shrink-0 w-full" data-node-id="3:3777" data-name="[Hospital Image] · [Patient Room]">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[20px] size-full" src={imgHospitalImagePatientRoom} />
+            </div>
+            <p className="[word-break:break-word] font-['Manrope:SemiBold'] font-semibold leading-[1.5] relative shrink-0 text-[#153a4b] text-[24px] w-full" data-node-id="3:3778">
+              [Patient Room]
+            </p>
+            <p className="[word-break:break-word] font-['Inter:Regular'] font-normal leading-[1.5] not-italic relative shrink-0 text-[#536f7c] text-[14px] w-full" data-node-id="3:3779">
+              [Facility Description]
+            </p>
+          </div>
+          <div className="content-stretch flex flex-col gap-[16px] items-start overflow-clip relative shrink-0 w-[342px]" data-node-id="3:3780" data-name="[Diagnostic Centre]">
+            <div className="h-[320px] relative rounded-[20px] shrink-0 w-full" data-node-id="3:3781" data-name="[Hospital Image] · [Diagnostic Centre]">
+              <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[20px] size-full" src={imgHospitalImageDiagnosticSuite} />
+            </div>
+            <p className="[word-break:break-word] font-['Manrope:SemiBold'] font-semibold leading-[1.5] relative shrink-0 text-[#153a4b] text-[24px] w-full" data-node-id="3:3782">
+              [Diagnostic Centre]
+            </p>
+            <p className="[word-break:break-word] font-['Inter:Regular'] font-normal leading-[1.5] not-italic relative shrink-0 text-[#536f7c] text-[14px] w-full" data-node-id="3:3783">
+              [Facility Description]
+            </p>
+          </div>
+        </div>
+      </div>
+      <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="3:3784" data-name="Appointment CTA">
+        <AppointmentCta className="bg-white content-stretch flex flex-col items-start p-[32px] relative shrink-0 w-full" />
+      </div>
+      <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="3:3786" data-name="Footer">
+        <Footer className="[word-break:break-word] bg-[#153a4b] content-stretch flex flex-col gap-[40px] items-start px-[32px] py-[48px] relative shrink-0 w-full" />
+      </div>
+    </div>
+  );
+}
+===== contact page composition =====
+export default function ContactTablet768() {
+  return (
+    <div className="bg-white content-stretch flex flex-col items-start relative size-full" data-node-id="3:4024" data-name="Contact · Tablet 768">
+      <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="3:4025" data-name="Header">
+        <Header className="bg-white content-stretch flex flex-col items-start relative shrink-0 w-full" />
+      </div>
+      <div className="[word-break:break-word] bg-[#e6f1fa] content-stretch flex flex-col gap-[24px] items-start overflow-clip px-[32px] py-[56px] relative shrink-0 w-full" data-node-id="3:4027" data-name="Page intro">
+        <p className="font-['Inter:Regular'] font-normal leading-[1.5] not-italic relative shrink-0 text-[#536f7c] text-[14px] w-full whitespace-pre-wrap" data-node-id="3:4028">{`Home  /  Contact`}</p>
+        <p className="font-['Inter:Semi_Bold'] font-semibold leading-[1.5] not-italic relative shrink-0 text-[#0f766e] text-[12px] w-full" data-node-id="3:4029">
+          WE ARE HERE TO HELP
+        </p>
+        <div className="font-['Manrope:SemiBold'] font-semibold leading-[0] relative shrink-0 text-[#1e6fb8] text-[44px] w-full" data-node-id="3:4030">
+          <p className="leading-[1.12] mb-0">Let’s make care</p>
+          <p className="leading-[1.12]">easier to reach.</p>
+        </div>
+        <p className="font-['Inter:Regular'] font-normal leading-[1.5] not-italic relative shrink-0 text-[#536f7c] text-[18px] w-full" data-node-id="3:4031">
+          Connect with [Hospital Name] for appointments, general enquiries and patient support.
+        </p>
+      </div>
+      <div className="bg-white content-stretch flex flex-col items-start overflow-clip px-[32px] py-[56px] relative shrink-0 w-full" data-node-id="3:4032" data-name="Contact details">
+        <div className="content-start flex flex-wrap gap-[20px] items-start overflow-clip relative shrink-0 w-full" data-node-id="3:4033" data-name="Grid · Contact information">
+          <InformationCard
+            className="[word-break:break-word] bg-[#d8f0ea] content-stretch flex flex-col gap-[16px] items-start p-[28px] relative rounded-[16px] shrink-0 w-[342px]"
+            description="[Hospital Address]
+[City, State, Postal Code]"
+            title="Visit us"
+          />
+          <InformationCard
+            className="[word-break:break-word] bg-[#d8f0ea] content-stretch flex flex-col gap-[16px] items-start p-[28px] relative rounded-[16px] shrink-0 w-[342px]"
+            description="[Contact Number]
+[Email Address]"
+            number="02"
+            title="Call or email"
+          />
+          <InformationCard
+            className="[word-break:break-word] bg-[#d8f0ea] content-stretch flex flex-col gap-[16px] items-start p-[28px] relative rounded-[16px] shrink-0 w-[342px]"
+            description="[Working Hours]
+Emergency: [Emergency Helpline]"
+            number="03"
+            title="Here when you need us"
+          />
+        </div>
+      </div>
+      <div className="bg-[#f4f7f8] content-stretch flex flex-col items-start overflow-clip px-[32px] py-[56px] relative shrink-0 w-full" data-node-id="3:4037" data-name="Contact form and map">
+        <div className="content-stretch flex flex-col gap-[24px] items-start overflow-clip relative shrink-0 w-full" data-node-id="3:4038" data-name="Split · Contact and directions">
+          <div className="content-stretch flex flex-col gap-[24px] items-start overflow-clip relative shrink-0 w-full" data-node-id="3:4039" data-name="Directions and support">
+            <p className="[word-break:break-word] font-['Inter:Semi_Bold'] font-semibold leading-[1.5] not-italic relative shrink-0 text-[#0f766e] text-[12px] w-full" data-node-id="3:4040">
+              FIND YOUR WAY
+            </p>
+            <p className="[word-break:break-word] font-['Manrope:SemiBold'] font-semibold leading-[1.5] relative shrink-0 text-[#1e6fb8] text-[34px] w-full" data-node-id="3:4041">
+              We look forward to welcoming you.
+            </p>
+            <p className="[word-break:break-word] font-['Inter:Regular'] font-normal leading-[1.5] not-italic relative shrink-0 text-[#536f7c] text-[18px] w-full" data-node-id="3:4042">
+              [Directions to Hospital] · Add parking, public transport and accessibility information here.
+            </p>
+            <div className="bg-[#e6f1fa] content-stretch flex flex-col gap-[24px] items-start justify-center min-h-[300px] overflow-clip p-[32px] relative rounded-[20px] shrink-0 w-full" data-node-id="3:4043" data-name="[Map Embed Placeholder]">
+              <p className="[word-break:break-word] font-['Manrope:SemiBold'] font-semibold leading-[1.12] relative shrink-0 text-[#1e6fb8] text-[44px] w-full" data-node-id="3:4044">
+                ⌖
+              </p>
+              <p className="[word-break:break-word] font-['Manrope:SemiBold'] font-semibold leading-[1.5] relative shrink-0 text-[#1e6fb8] text-[24px] w-full" data-node-id="3:4045">
+                [Hospital Location Map]
+              </p>
+              <div className="[word-break:break-word] font-['Inter:Regular'] font-normal leading-[0] not-italic relative shrink-0 text-[#536f7c] text-[16px] w-full" data-node-id="3:4046">
+                <p className="leading-[1.5] mb-0">[Hospital Address]</p>
+                <p className="leading-[1.5]">Replace with the hospital’s map or location embed.</p>
+              </div>
+              <Button className="border border-[#d8e5eb] border-solid content-stretch drop-shadow-[0px_8px_10px_rgba(26,77,115,0.09)] flex items-start p-[16px] relative rounded-[10px] shrink-0 w-full" label="Get directions  ↗" style="Secondary" />
+            </div>
+            <div className="[word-break:break-word] font-['Inter:Regular'] font-normal leading-[0] not-italic relative shrink-0 text-[#536f7c] text-[16px] w-full" data-node-id="3:4048">
+              <p className="leading-[1.5] mb-0">[Working Hours]</p>
+              <p className="leading-[1.5]">[Contact Number] · [Email Address]</p>
+            </div>
+            <p className="[word-break:break-word] font-['Inter:Semi_Bold'] font-semibold leading-[1.5] not-italic relative shrink-0 text-[#0f766e] text-[12px] w-full" data-node-id="3:4049">
+              CONNECT WITH US
+            </p>
+            <p className="[word-break:break-word] font-['Inter:Semi_Bold'] font-semibold leading-[1.5] not-italic relative shrink-0 text-[#1e6fb8] text-[14px] w-full whitespace-pre-wrap" data-node-id="3:4050">{`Facebook  ↗    Instagram  ↗    LinkedIn  ↗`}</p>
+          </div>
+          <ContactForm className="bg-white border border-[#d8e5eb] border-solid content-stretch flex flex-col gap-[24px] items-start p-[32px] relative rounded-[20px] shrink-0 w-full" />
+        </div>
+      </div>
+      <div className="content-stretch flex flex-col items-start overflow-clip relative shrink-0 w-full" data-node-id="3:4052" data-name="Footer">
+        <Footer className="[word-break:break-word] bg-[#153a4b] content-stretch flex flex-col gap-[40px] items-start px-[32px] py-[48px] relative shrink-0 w-full" />
+      </div>
+    </div>
+  );
+}
+
+--- stderr ---
+
+
+Use `read` on the stdout/stderr paths above for the full output.

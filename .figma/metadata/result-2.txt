@@ -1,0 +1,1761 @@
+<canvas id="0:1" name="Page 1" x="0" y="0" width="0" height="0">
+  <section id="3:46" name="03 · Homepage" x="-41" y="-34" width="1520" height="5985">
+    <frame id="1:3" name="Homepage · Desktop 1440" x="40" y="64" width="1440" height="6467">
+      <frame id="3:47" name="Header" x="0" y="0" width="1440" height="141">
+        <instance id="3:360" name="Header" x="0" y="0" width="1440" height="141" />
+      </frame>
+      <frame id="3:48" name="Hero" x="0" y="141" width="1440" height="841">
+        <frame id="3:678" name="Split · Hero" x="80" y="56" width="1280" height="578">
+          <frame id="3:679" name="Hero copy" x="0" y="104" width="616" height="370">
+            <text id="3:680" name="EXPERT HANDS. HUMAN HEARTS." x="0" y="0" width="616" height="18" />
+            <text id="3:681" name="Compassionate Care.
+Advanced Healthcare." x="0" y="42" width="616" height="126" />
+            <text id="3:682" name="At [Hospital Name], we bring medical expertise and" x="0" y="192" width="616" height="54" />
+            <frame id="3:683" name="Actions · Hero" x="0" y="270" width="616" height="55">
+              <instance id="3:684" name="Button" x="0" y="0" width="201" height="55" />
+              <instance id="3:686" name="Button" x="213" y="0" width="176" height="55" />
+            </frame>
+            <text id="3:688" name="[Hospital Tagline]  ·  Patient-first care, every d" x="0" y="349" width="616" height="21" />
+          </frame>
+          <frame id="3:689" name="Hero photography" x="664" y="0" width="616" height="578">
+            <rounded-rectangle id="3:690" name="[Hospital Image] · Compassionate consultation" x="0" y="0" width="616" height="492" />
+            <frame id="3:691" name="Floating care assurance" x="0" y="492" width="616" height="86">
+              <text id="3:692" name="✚" x="20" y="20" width="21" height="36" />
+              <frame id="3:693" name="Care assurance copy" x="57" y="20" width="539" height="46">
+                <text id="3:694" name="The right care. The right support." x="0" y="0" width="539" height="21" />
+                <text id="3:695" name="Specialists who put you first." x="0" y="25" width="539" height="21" />
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+        <frame id="3:696" name="Split · Quick care widget" x="80" y="666" width="1280" height="127">
+          <frame id="3:697" name="Quick care heading" x="24" y="24" width="314" height="73">
+            <text id="3:698" name="How can we help you?" x="0" y="0" width="314" height="36" />
+            <text id="3:699" name="Your care journey starts here." x="0" y="52" width="314" height="21" />
+          </frame>
+          <frame id="3:700" name="FIND THE RIGHT CARE" x="362" y="24" width="346" height="79">
+            <text id="3:701" name="FIND THE RIGHT CARE" x="16" y="16" width="314" height="18" />
+            <text id="3:702" name="Choose a department  ⌄" x="16" y="42" width="314" height="21" />
+          </frame>
+          <frame id="3:703" name="PLAN YOUR VISIT" x="732" y="24" width="346" height="79">
+            <text id="3:704" name="PLAN YOUR VISIT" x="16" y="16" width="314" height="18" />
+            <text id="3:705" name="[Appointment Date]  ⌄" x="16" y="42" width="314" height="21" />
+          </frame>
+          <instance id="3:706" name="Button" x="1102" y="24" width="154" height="55" />
+        </frame>
+      </frame>
+      <frame id="3:49" name="Statistics" x="0" y="982" width="1440" height="272">
+        <instance id="3:708" name="Hospital statistics" x="80" y="32" width="1280" height="158" />
+        <text id="3:721" name="[Hospital Statistics] · All figures are editable p" x="80" y="222" width="1280" height="18" />
+      </frame>
+      <frame id="3:50" name="Departments" x="0" y="1254" width="1440" height="740">
+        <text id="3:722" name="OUR DEPARTMENTS" x="80" y="80" width="1280" height="18" />
+        <text id="3:723" name="Specialist expertise. Connected care." x="80" y="130" width="1280" height="57" />
+        <text id="3:724" name="From everyday concerns to complex conditions, find" x="80" y="219" width="1280" height="27" />
+        <frame id="3:725" name="Grid · Featured departments" x="80" y="278" width="1280" height="295">
+          <instance id="3:726" name="Department card" x="0" y="0" width="302" height="295" />
+          <instance id="3:732" name="Department card" x="326" y="0" width="302" height="271" />
+          <instance id="3:738" name="Department card" x="652" y="0" width="302" height="271" />
+          <instance id="3:744" name="Department card" x="978" y="0" width="302" height="295" />
+        </frame>
+        <instance id="3:750" name="Button" x="80" y="605" width="198" height="55" />
+      </frame>
+      <frame id="3:51" name="Why choose us" x="0" y="1994" width="1440" height="674">
+        <frame id="3:752" name="Split · Why choose us" x="80" y="80" width="1280" height="514">
+          <frame id="3:753" name="Why care matters" x="0" y="0" width="608" height="492">
+            <text id="3:754" name="THE WAY WE CARE" x="0" y="0" width="608" height="18" />
+            <text id="3:755" name="Expertise you trust.
+Care you can feel." x="0" y="34" width="608" height="114" />
+            <text id="3:756" name="A hospital experience built around what matters mo" x="0" y="164" width="608" height="54" />
+            <text id="3:757" name="At [Hospital Name], care is more than a treatment." x="0" y="234" width="608" height="48" />
+            <instance id="3:758" name="Emergency information" x="0" y="298" width="1280" height="194" />
+          </frame>
+          <frame id="3:763" name="Grid · Care commitments" x="672" y="0" width="608" height="514">
+            <instance id="3:764" name="Information card" x="0" y="0" width="294" height="229" />
+            <instance id="3:768" name="Information card" x="314" y="0" width="294" height="229" />
+            <instance id="3:772" name="Information card" x="0" y="249" width="294" height="265" />
+            <instance id="3:776" name="Information card" x="314" y="249" width="294" height="229" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="3:52" name="Doctors" x="0" y="2668" width="1440" height="1046">
+        <text id="3:780" name="PEOPLE BEHIND YOUR CARE" x="80" y="80" width="1280" height="18" />
+        <text id="3:781" name="Meet your healthcare partners." x="80" y="130" width="1280" height="57" />
+        <text id="3:782" name="Dedicated specialists. Shared expertise. A persona" x="80" y="219" width="1280" height="27" />
+        <frame id="3:783" name="Grid · Featured doctors" x="80" y="278" width="1280" height="601">
+          <instance id="3:784" name="Doctor card" x="0" y="0" width="410.6600036621094" height="601" />
+          <instance id="3:796" name="Doctor card" x="434.6600036621094" y="0" width="410.6600036621094" height="601" />
+          <instance id="3:808" name="Doctor card" x="869.3200073242188" y="0" width="410.6600036621094" height="601" />
+        </frame>
+        <instance id="3:820" name="Button" x="80" y="911" width="188" height="55" />
+      </frame>
+      <frame id="3:53" name="Infrastructure" x="0" y="3714" width="1440" height="590">
+        <frame id="3:822" name="Split · Infrastructure" x="80" y="80" width="1280" height="430">
+          <frame id="3:823" name="Hospital spaces photo" x="0" y="0" width="608" height="430">
+            <rounded-rectangle id="3:824" name="[Hospital Image] · Infrastructure" x="0" y="0" width="608" height="430" />
+          </frame>
+          <frame id="3:825" name="Infrastructure overview" x="672" y="0" width="608" height="409">
+            <text id="3:826" name="DESIGNED FOR YOUR COMFORT" x="0" y="0" width="608" height="18" />
+            <text id="3:827" name="Advanced care.
+Thoughtful spaces." x="0" y="42" width="608" height="114" />
+            <text id="3:828" name="Discover a reassuring environment where modern med" x="0" y="180" width="608" height="54" />
+            <text id="3:829" name="✓  Advanced diagnostics and treatment spaces
+✓  Co" x="0" y="258" width="608" height="72" />
+            <instance id="3:830" name="Button" x="0" y="354" width="192" height="55" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="3:54" name="Testimonials" x="0" y="4304" width="1440" height="608">
+        <text id="3:832" name="PATIENT EXPERIENCES" x="80" y="80" width="1280" height="18" />
+        <text id="3:833" name="Care that makes a difference." x="80" y="130" width="1280" height="57" />
+        <text id="3:834" name="[Patient Testimonial] · Illustrative layout. Repla" x="80" y="219" width="1280" height="27" />
+        <frame id="3:835" name="Grid · Patient stories" x="80" y="278" width="1280" height="250">
+          <instance id="3:836" name="Testimonial card" x="0" y="0" width="410.6600036621094" height="250" />
+          <instance id="3:840" name="Testimonial card" x="434.6600036621094" y="0" width="410.6600036621094" height="250" />
+          <instance id="3:844" name="Testimonial card" x="869.3200073242188" y="0" width="410.6600036621094" height="223" />
+        </frame>
+      </frame>
+      <frame id="3:55" name="Articles" x="0" y="4912" width="1440" height="794">
+        <text id="3:848" name="HEALTH &amp; WELLBEING" x="80" y="80" width="1280" height="18" />
+        <text id="3:849" name="A little knowledge. A healthier you." x="80" y="130" width="1280" height="57" />
+        <text id="3:850" name="Practical information for everyday wellbeing. Samp" x="80" y="219" width="1280" height="27" />
+        <frame id="3:851" name="Grid · Health articles" x="80" y="278" width="1280" height="436">
+          <frame id="3:852" name="Small habits for a healthier heart" x="0" y="0" width="410.6600036621094" height="436">
+            <rounded-rectangle id="3:853" name="[Article Image]" x="0" y="0" width="410.6600036621094" height="220" />
+            <frame id="3:854" name="Article summary" x="0" y="220" width="410.6600036621094" height="216">
+              <text id="3:855" name="PREVENTIVE HEALTH" x="24" y="24" width="362.6600036621094" height="18" />
+              <text id="3:856" name="Small habits for a healthier heart" x="24" y="54" width="362.6600036621094" height="72" />
+              <text id="3:857" name="[Publish Date]  ·  [Reading Time]" x="24" y="138" width="362.6600036621094" height="21" />
+              <text id="3:858" name="Read article  ↗" x="24" y="171" width="362.6600036621094" height="21" />
+            </frame>
+          </frame>
+          <frame id="3:859" name="Preparing for your hospital visit" x="434.6600036621094" y="0" width="410.6600036621094" height="400">
+            <rounded-rectangle id="3:860" name="[Article Image]" x="0" y="0" width="410.6600036621094" height="220" />
+            <frame id="3:861" name="Article summary" x="0" y="220" width="410.6600036621094" height="180">
+              <text id="3:862" name="PATIENT GUIDE" x="24" y="24" width="362.6600036621094" height="18" />
+              <text id="3:863" name="Preparing for your hospital visit" x="24" y="54" width="362.6600036621094" height="36" />
+              <text id="3:864" name="[Publish Date]  ·  [Reading Time]" x="24" y="102" width="362.6600036621094" height="21" />
+              <text id="3:865" name="Read article  ↗" x="24" y="135" width="362.6600036621094" height="21" />
+            </frame>
+          </frame>
+          <frame id="3:866" name="Understanding routine health checks" x="869.3200073242188" y="0" width="410.6600036621094" height="436">
+            <rounded-rectangle id="3:867" name="[Article Image]" x="0" y="0" width="410.6600036621094" height="220" />
+            <frame id="3:868" name="Article summary" x="0" y="220" width="410.6600036621094" height="216">
+              <text id="3:869" name="HEALTH EXPLAINED" x="24" y="24" width="362.6600036621094" height="18" />
+              <text id="3:870" name="Understanding routine health checks" x="24" y="54" width="362.6600036621094" height="72" />
+              <text id="3:871" name="[Publish Date]  ·  [Reading Time]" x="24" y="138" width="362.6600036621094" height="21" />
+              <text id="3:872" name="Read article  ↗" x="24" y="171" width="362.6600036621094" height="21" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="3:56" name="Appointment CTA" x="0" y="5706" width="1440" height="394">
+        <instance id="3:397" name="Appointment CTA" x="0" y="0" width="1440" height="394" />
+      </frame>
+      <frame id="3:57" name="Footer" x="0" y="6100" width="1440" height="367">
+        <instance id="3:380" name="Footer" x="0" y="0" width="1440" height="367" />
+      </frame>
+    </frame>
+  </section>
+  <section id="3:58" name="04 · About Hospital" x="1599" y="-34" width="1520" height="4140">
+    <frame id="1:4" name="About Hospital · Desktop 1440" x="40" y="64" width="1440" height="4434">
+      <frame id="3:59" name="Header" x="0" y="0" width="1440" height="141">
+        <instance id="3:404" name="Header" x="0" y="0" width="1440" height="141" />
+      </frame>
+      <frame id="3:60" name="Page intro" x="0" y="141" width="1440" height="390">
+        <text id="3:448" name="Home  /  About" x="80" y="56" width="1280" height="21" />
+        <text id="3:449" name="OUR STORY" x="80" y="109" width="1280" height="18" />
+        <text id="3:450" name="Better care begins
+with a shared purpose." x="80" y="159" width="1280" height="116" />
+        <text id="3:451" name="Get to know [Hospital Name] — our people, our appr" x="80" y="307" width="1280" height="27" />
+      </frame>
+      <frame id="3:61" name="Introduction" x="0" y="531" width="1440" height="640">
+        <frame id="3:873" name="Split · Introduction" x="80" y="80" width="1280" height="480">
+          <frame id="3:874" name="Our hospital image" x="0" y="0" width="608" height="480">
+            <rounded-rectangle id="3:875" name="[Hospital Image] · Our hospital" x="0" y="0" width="608" height="480" />
+          </frame>
+          <frame id="3:876" name="Hospital introduction" x="672" y="0" width="608" height="401">
+            <text id="3:877" name="[HOSPITAL NAME]" x="0" y="0" width="608" height="18" />
+            <text id="3:878" name="A tradition of care.
+A future of possibilities." x="0" y="34" width="608" height="114" />
+            <text id="3:879" name="[Hospital Introduction]" x="0" y="164" width="608" height="27" />
+            <text id="3:880" name="Built on a belief that good healthcare should feel" x="0" y="207" width="608" height="72" />
+            <text id="3:881" name="OUR JOURNEY" x="0" y="295" width="608" height="18" />
+            <text id="3:882" name="[Founding Year] — [Hospital History]
+[Milestone Ye" x="0" y="329" width="608" height="72" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="3:62" name="Mission and vision" x="0" y="1171" width="1440" height="528">
+        <text id="3:883" name="OUR PURPOSE" x="80" y="80" width="1280" height="18" />
+        <text id="3:884" name="Guided by people. Driven by care." x="80" y="130" width="1280" height="57" />
+        <frame id="3:885" name="Grid · Mission and vision" x="80" y="219" width="1280" height="229">
+          <instance id="3:886" name="Information card" x="0" y="0" width="628" height="229" />
+          <instance id="3:890" name="Information card" x="652" y="0" width="628" height="229" />
+        </frame>
+      </frame>
+      <frame id="3:63" name="Core values" x="0" y="1699" width="1440" height="528">
+        <text id="3:894" name="WHAT WE STAND FOR" x="80" y="80" width="1280" height="18" />
+        <text id="3:895" name="Values that shape every interaction." x="80" y="130" width="1280" height="57" />
+        <frame id="3:896" name="Grid · Core values" x="80" y="219" width="1280" height="229">
+          <instance id="3:897" name="Information card" x="0" y="0" width="410.6600036621094" height="229" />
+          <instance id="3:901" name="Information card" x="434.6600036621094" y="0" width="410.6600036621094" height="229" />
+          <instance id="3:905" name="Information card" x="869.3200073242188" y="0" width="410.6600036621094" height="229" />
+        </frame>
+      </frame>
+      <frame id="3:64" name="Medical excellence" x="0" y="2227" width="1440" height="587">
+        <text id="3:909" name="MEDICAL EXCELLENCE" x="80" y="80" width="1280" height="18" />
+        <text id="3:910" name="Progress with a purpose." x="80" y="130" width="1280" height="57" />
+        <text id="3:911" name="Our approach connects specialist expertise, modern" x="80" y="219" width="1280" height="27" />
+        <frame id="3:912" name="Grid · Achievements" x="80" y="278" width="1280" height="229">
+          <instance id="3:913" name="Information card" x="0" y="0" width="410.6600036621094" height="229" />
+          <instance id="3:917" name="Information card" x="434.6600036621094" y="0" width="410.6600036621094" height="229" />
+          <instance id="3:921" name="Information card" x="869.3200073242188" y="0" width="410.6600036621094" height="229" />
+        </frame>
+      </frame>
+      <frame id="3:65" name="Leadership" x="0" y="2814" width="1440" height="859">
+        <text id="3:925" name="OUR LEADERSHIP" x="80" y="80" width="1280" height="18" />
+        <text id="3:926" name="People who lead with purpose." x="80" y="130" width="1280" height="57" />
+        <text id="3:927" name="[Leadership Introduction] · Replace with approved " x="80" y="219" width="1280" height="27" />
+        <frame id="3:928" name="Grid · Leadership team" x="80" y="278" width="1280" height="501">
+          <frame id="3:929" name="[Leader Name] · Leadership profile" x="0" y="0" width="410.6600036621094" height="501">
+            <rounded-rectangle id="3:930" name="[Leadership Photograph]" x="0" y="0" width="410.6600036621094" height="300" />
+            <frame id="3:931" name="Leadership biography" x="0" y="300" width="410.6600036621094" height="201">
+              <text id="3:932" name="[Leader Name]" x="24" y="24" width="362.6600036621094" height="36" />
+              <text id="3:933" name="[Leadership Role]" x="24" y="72" width="362.6600036621094" height="21" />
+              <text id="3:934" name="[Leadership Biography] · A short introduction to e" x="24" y="105" width="362.6600036621094" height="72" />
+            </frame>
+          </frame>
+          <frame id="3:935" name="[Leader Name] · Leadership profile" x="434.6600036621094" y="0" width="410.6600036621094" height="501">
+            <rounded-rectangle id="3:936" name="[Leadership Photograph]" x="0" y="0" width="410.6600036621094" height="300" />
+            <frame id="3:937" name="Leadership biography" x="0" y="300" width="410.6600036621094" height="201">
+              <text id="3:938" name="[Leader Name]" x="24" y="24" width="362.6600036621094" height="36" />
+              <text id="3:939" name="[Leadership Role]" x="24" y="72" width="362.6600036621094" height="21" />
+              <text id="3:940" name="[Leadership Biography] · A short introduction to e" x="24" y="105" width="362.6600036621094" height="72" />
+            </frame>
+          </frame>
+          <frame id="3:941" name="[Leader Name] · Leadership profile" x="869.3200073242188" y="0" width="410.6600036621094" height="501">
+            <rounded-rectangle id="3:942" name="[Leadership Photograph]" x="0" y="0" width="410.6600036621094" height="300" />
+            <frame id="3:943" name="Leadership biography" x="0" y="300" width="410.6600036621094" height="201">
+              <text id="3:944" name="[Leader Name]" x="24" y="24" width="362.6600036621094" height="36" />
+              <text id="3:945" name="[Leadership Role]" x="24" y="72" width="362.6600036621094" height="21" />
+              <text id="3:946" name="[Leadership Biography] · A short introduction to e" x="24" y="105" width="362.6600036621094" height="72" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="3:66" name="Appointment CTA" x="0" y="3673" width="1440" height="394">
+        <instance id="3:441" name="Appointment CTA" x="0" y="0" width="1440" height="394" />
+      </frame>
+      <frame id="3:67" name="Footer" x="0" y="4067" width="1440" height="367">
+        <instance id="3:424" name="Footer" x="0" y="0" width="1440" height="367" />
+      </frame>
+    </frame>
+  </section>
+  <section id="3:68" name="05 · Departments" x="3239" y="-34" width="1520" height="2775">
+    <frame id="1:5" name="Departments · Desktop 1440" x="40" y="64" width="1440" height="2930">
+      <frame id="3:69" name="Header" x="0" y="0" width="1440" height="141">
+        <instance id="3:452" name="Header" x="0" y="0" width="1440" height="141" />
+      </frame>
+      <frame id="3:70" name="Page intro" x="0" y="141" width="1440" height="390">
+        <text id="3:496" name="Home  /  Departments" x="80" y="56" width="1280" height="21" />
+        <text id="3:497" name="SPECIALIST CARE" x="80" y="109" width="1280" height="18" />
+        <text id="3:498" name="Expertise for every
+stage of life." x="80" y="159" width="1280" height="116" />
+        <text id="3:499" name="Explore our medical departments and find the right" x="80" y="307" width="1280" height="27" />
+      </frame>
+      <frame id="3:71" name="Department directory" x="0" y="531" width="1440" height="1263">
+        <frame id="3:947" name="Split · Department search" x="80" y="80" width="1280" height="157">
+          <instance id="3:948" name="Input field" x="24" y="24" width="1015" height="109" />
+          <instance id="3:953" name="Button" x="1063" y="24" width="193" height="55" />
+        </frame>
+        <text id="3:955" name="9 departments  ·  Sample specialities — fully edit" x="80" y="269" width="1280" height="21" />
+        <frame id="3:956" name="Grid · All departments" x="80" y="322" width="1280" height="861">
+          <instance id="3:957" name="Department card" x="0" y="0" width="410.6600036621094" height="271" />
+          <instance id="3:963" name="Department card" x="434.6600036621094" y="0" width="410.6600036621094" height="271" />
+          <instance id="3:969" name="Department card" x="869.3200073242188" y="0" width="410.6600036621094" height="271" />
+          <instance id="3:975" name="Department card" x="0" y="295" width="410.6600036621094" height="271" />
+          <instance id="3:981" name="Department card" x="434.6600036621094" y="295" width="410.6600036621094" height="271" />
+          <instance id="3:987" name="Department card" x="869.3200073242188" y="295" width="410.6600036621094" height="271" />
+          <instance id="3:993" name="Department card" x="0" y="590" width="410.6600036621094" height="271" />
+          <instance id="3:999" name="Department card" x="434.6600036621094" y="590" width="410.6600036621094" height="271" />
+          <instance id="3:1005" name="Department card" x="869.3200073242188" y="590" width="410.6600036621094" height="271" />
+        </frame>
+      </frame>
+      <frame id="3:72" name="Care guidance" x="0" y="1794" width="1440" height="375">
+        <frame id="3:1011" name="Split · Care guidance" x="80" y="80" width="1280" height="215">
+          <frame id="3:1012" name="Care guidance copy" x="0" y="0" width="840" height="161">
+            <text id="3:1013" name="NOT SURE WHERE TO START?" x="0" y="0" width="840" height="18" />
+            <text id="3:1014" name="We can help you find your next step." x="0" y="34" width="840" height="57" />
+            <text id="3:1015" name="Share your concern with our care team. We will gui" x="0" y="107" width="840" height="54" />
+          </frame>
+          <instance id="3:1016" name="Emergency information" x="880" y="0" width="400" height="215" />
+        </frame>
+      </frame>
+      <frame id="3:73" name="Appointment CTA" x="0" y="2169" width="1440" height="394">
+        <instance id="3:489" name="Appointment CTA" x="0" y="0" width="1440" height="394" />
+      </frame>
+      <frame id="3:74" name="Footer" x="0" y="2563" width="1440" height="367">
+        <instance id="3:472" name="Footer" x="0" y="0" width="1440" height="367" />
+      </frame>
+    </frame>
+  </section>
+  <section id="3:75" name="06 · Doctors" x="4879" y="-34" width="1520" height="2845">
+    <frame id="1:6" name="Doctors · Desktop 1440" x="40" y="64" width="1440" height="3007">
+      <frame id="3:76" name="Header" x="0" y="0" width="1440" height="141">
+        <instance id="3:500" name="Header" x="0" y="0" width="1440" height="141" />
+      </frame>
+      <frame id="3:77" name="Page intro" x="0" y="141" width="1440" height="390">
+        <text id="3:544" name="Home  /  Doctors" x="80" y="56" width="1280" height="21" />
+        <text id="3:545" name="MEET YOUR CARE TEAM" x="80" y="109" width="1280" height="18" />
+        <text id="3:546" name="Experienced minds.
+Compassionate people." x="80" y="159" width="1280" height="116" />
+        <text id="3:547" name="Find a specialist who listens, understands and hel" x="80" y="307" width="1280" height="27" />
+      </frame>
+      <frame id="3:78" name="Doctor directory" x="0" y="531" width="1440" height="1715">
+        <frame id="3:1021" name="Split · Doctor search" x="80" y="80" width="1280" height="157">
+          <instance id="3:1022" name="Input field" x="24" y="24" width="520" height="109" />
+          <instance id="3:1027" name="Input field" x="568" y="24" width="520" height="109" />
+          <instance id="3:1032" name="Button" x="1112" y="24" width="144" height="55" />
+        </frame>
+        <text id="3:1034" name="6 specialist profiles  ·  Sample directory" x="80" y="269" width="1280" height="21" />
+        <frame id="3:1035" name="Grid · Doctor directory" x="80" y="322" width="1280" height="1226">
+          <instance id="3:1036" name="Doctor card" x="0" y="0" width="410.6600036621094" height="601" />
+          <instance id="3:1048" name="Doctor card" x="434.6600036621094" y="0" width="410.6600036621094" height="601" />
+          <instance id="3:1060" name="Doctor card" x="869.3200073242188" y="0" width="410.6600036621094" height="601" />
+          <instance id="3:1072" name="Doctor card" x="0" y="625" width="410.6600036621094" height="601" />
+          <instance id="3:1084" name="Doctor card" x="434.6600036621094" y="625" width="410.6600036621094" height="601" />
+          <instance id="3:1096" name="Doctor card" x="869.3200073242188" y="625" width="410.6600036621094" height="601" />
+        </frame>
+        <frame id="3:1108" name="Actions · Directory pagination" x="80" y="1580" width="1280" height="55">
+          <instance id="3:1109" name="Button" x="0" y="0" width="110" height="55" />
+          <text id="3:1111" name="Page 1 of 1" x="122" y="0" width="72" height="21" />
+          <instance id="3:1112" name="Button" x="206" y="0" width="83" height="55" />
+        </frame>
+      </frame>
+      <frame id="3:79" name="Appointment CTA" x="0" y="2246" width="1440" height="394">
+        <instance id="3:537" name="Appointment CTA" x="0" y="0" width="1440" height="394" />
+      </frame>
+      <frame id="3:80" name="Footer" x="0" y="2640" width="1440" height="367">
+        <instance id="3:520" name="Footer" x="0" y="0" width="1440" height="367" />
+      </frame>
+    </frame>
+  </section>
+  <section id="3:81" name="07 · Appointment Booking" x="6519" y="-34" width="1520" height="2852">
+    <frame id="1:7" name="Appointment Booking · Desktop 1440" x="40" y="64" width="1440" height="3015">
+      <frame id="3:82" name="Header" x="0" y="0" width="1440" height="141">
+        <instance id="3:548" name="Header" x="0" y="0" width="1440" height="141" />
+      </frame>
+      <frame id="3:83" name="Page intro" x="0" y="141" width="1440" height="390">
+        <text id="3:585" name="Home  /  Appointment" x="80" y="56" width="1280" height="21" />
+        <text id="3:586" name="APPOINTMENTS" x="80" y="109" width="1280" height="18" />
+        <text id="3:587" name="Your next step
+towards better health." x="80" y="159" width="1280" height="116" />
+        <text id="3:588" name="Request an appointment with [Hospital Name]. Our c" x="80" y="307" width="1280" height="27" />
+      </frame>
+      <frame id="3:84" name="Appointment form" x="0" y="531" width="1440" height="1196">
+        <frame id="3:1308" name="Split · Appointment booking" x="80" y="80" width="1280" height="1036">
+          <instance id="3:1309" name="Appointment form · Desktop" x="0" y="0" width="832" height="1036" />
+          <frame id="3:1360" name="Appointment support" x="864" y="0" width="416" height="886">
+            <instance id="3:1361" name="Emergency information" x="0" y="0" width="416" height="215" />
+            <frame id="3:1366" name="What happens next" x="0" y="239" width="416" height="443">
+              <text id="3:1367" name="A simpler path to care." x="28" y="28" width="360" height="36" />
+              <text id="3:1368" name="01  Share your preferences" x="28" y="88" width="360" height="21" />
+              <text id="3:1369" name="Choose the department, doctor and date that work f" x="28" y="133" width="360" height="48" />
+              <text id="3:1370" name="02  Hear from our team" x="28" y="205" width="360" height="21" />
+              <text id="3:1371" name="We will contact you at [Phone Number] to discuss a" x="28" y="250" width="360" height="48" />
+              <text id="3:1372" name="03  Visit with confidence" x="28" y="322" width="360" height="21" />
+              <text id="3:1373" name="Receive confirmation and any helpful preparation g" x="28" y="367" width="360" height="48" />
+            </frame>
+            <frame id="3:1374" name="Need appointment help?" x="0" y="706" width="416" height="180">
+              <text id="3:1375" name="Prefer to speak to someone?" x="28" y="28" width="360" height="36" />
+              <text id="3:1376" name="[Contact Number]
+[Email Address]
+[Working Hours]" x="28" y="80" width="360" height="72" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="3:85" name="Booking guidance" x="0" y="1727" width="1440" height="921">
+        <text id="3:1377" name="APPOINTMENT REQUEST STATES" x="80" y="80" width="1280" height="18" />
+        <text id="3:1378" name="Clear feedback at every step." x="80" y="130" width="1280" height="57" />
+        <text id="3:1379" name="Presentation states · Validation → Review → Reques" x="80" y="219" width="1280" height="24" />
+        <frame id="3:1380" name="Grid · Booking states" x="80" y="275" width="1280" height="566">
+          <instance id="3:1381" name="Appointment feedback" x="0" y="0" width="410.6600036621094" height="566" />
+          <instance id="3:1397" name="Appointment feedback" x="434.6600036621094" y="0" width="410.6600036621094" height="475" />
+          <instance id="3:1406" name="Appointment feedback" x="869.3200073242188" y="0" width="410.6600036621094" height="534" />
+        </frame>
+      </frame>
+      <frame id="3:86" name="Footer" x="0" y="2648" width="1440" height="367">
+        <instance id="3:568" name="Footer" x="0" y="0" width="1440" height="367" />
+      </frame>
+    </frame>
+  </section>
+  <section id="3:87" name="08 · Facilities" x="8159" y="-34" width="1520" height="3576">
+    <frame id="1:8" name="Facilities · Desktop 1440" x="40" y="64" width="1440" height="3812">
+      <frame id="3:88" name="Header" x="0" y="0" width="1440" height="141">
+        <instance id="3:589" name="Header" x="0" y="0" width="1440" height="141" />
+      </frame>
+      <frame id="3:89" name="Page intro" x="0" y="141" width="1440" height="390">
+        <text id="3:633" name="Home  /  Facilities" x="80" y="56" width="1280" height="21" />
+        <text id="3:634" name="SPACES DESIGNED FOR CARE" x="80" y="109" width="1280" height="18" />
+        <text id="3:635" name="Advanced facilities.
+A reassuring environment." x="80" y="159" width="1280" height="116" />
+        <text id="3:636" name="Discover thoughtfully designed spaces that support" x="80" y="307" width="1280" height="27" />
+      </frame>
+      <frame id="3:90" name="Infrastructure hero" x="0" y="531" width="1440" height="660">
+        <frame id="3:1416" name="Split · Advanced diagnostics" x="80" y="80" width="1280" height="500">
+          <frame id="3:1417" name="Diagnostic suite" x="0" y="0" width="608" height="500">
+            <rounded-rectangle id="3:1418" name="[Hospital Image] · Diagnostic suite" x="0" y="0" width="608" height="500" />
+          </frame>
+          <frame id="3:1419" name="Technology introduction" x="672" y="0" width="608" height="330">
+            <text id="3:1420" name="TECHNOLOGY WITH PURPOSE" x="0" y="0" width="608" height="18" />
+            <text id="3:1421" name="Equipped for care.
+Designed for people." x="0" y="42" width="608" height="114" />
+            <text id="3:1422" name="[Facilities Introduction] · Modern equipment and c" x="0" y="180" width="608" height="54" />
+            <text id="3:1423" name="[Equipment Name]
+[Technology or Facility Highlight" x="0" y="258" width="608" height="72" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="3:91" name="Facility grid" x="0" y="1191" width="1440" height="1093">
+        <text id="3:1424" name="OUR FACILITIES" x="80" y="80" width="1280" height="18" />
+        <text id="3:1425" name="Everything around your wellbeing." x="80" y="130" width="1280" height="57" />
+        <text id="3:1426" name="Replace the sample facility descriptions with serv" x="80" y="219" width="1280" height="27" />
+        <frame id="3:1427" name="Grid · Hospital facilities" x="80" y="278" width="1280" height="735">
+          <instance id="3:1428" name="Information card" x="0" y="0" width="410.6600036621094" height="229" />
+          <instance id="3:1432" name="Information card" x="434.6600036621094" y="0" width="410.6600036621094" height="229" />
+          <instance id="3:1436" name="Information card" x="869.3200073242188" y="0" width="410.6600036621094" height="229" />
+          <instance id="3:1440" name="Information card" x="0" y="253" width="410.6600036621094" height="229" />
+          <instance id="3:1444" name="Information card" x="434.6600036621094" y="253" width="410.6600036621094" height="229" />
+          <instance id="3:1448" name="Information card" x="869.3200073242188" y="253" width="410.6600036621094" height="229" />
+          <instance id="3:1452" name="Information card" x="0" y="506" width="410.6600036621094" height="229" />
+        </frame>
+      </frame>
+      <frame id="3:92" name="Infrastructure gallery" x="0" y="2284" width="1440" height="767">
+        <text id="3:1456" name="A CLOSER LOOK" x="80" y="80" width="1280" height="18" />
+        <text id="3:1457" name="Spaces that support better care." x="80" y="130" width="1280" height="57" />
+        <text id="3:1458" name="[Hospital Image] · Replace all demonstration photo" x="80" y="219" width="1280" height="27" />
+        <frame id="3:1459" name="Grid · Infrastructure photographs" x="80" y="278" width="1280" height="409">
+          <frame id="3:1460" name="[Hospital Reception]" x="0" y="0" width="410.6600036621094" height="409">
+            <rounded-rectangle id="3:1461" name="[Hospital Image] · [Hospital Reception]" x="0" y="0" width="410.6600036621094" height="320" />
+            <text id="3:1462" name="[Hospital Reception]" x="0" y="336" width="410.6600036621094" height="36" />
+            <text id="3:1463" name="[Facility Description]" x="0" y="388" width="410.6600036621094" height="21" />
+          </frame>
+          <frame id="3:1464" name="[Patient Room]" x="434.6600036621094" y="0" width="410.6600036621094" height="409">
+            <rounded-rectangle id="3:1465" name="[Hospital Image] · [Patient Room]" x="0" y="0" width="410.6600036621094" height="320" />
+            <text id="3:1466" name="[Patient Room]" x="0" y="336" width="410.6600036621094" height="36" />
+            <text id="3:1467" name="[Facility Description]" x="0" y="388" width="410.6600036621094" height="21" />
+          </frame>
+          <frame id="3:1468" name="[Diagnostic Centre]" x="869.3200073242188" y="0" width="410.6600036621094" height="409">
+            <rounded-rectangle id="3:1469" name="[Hospital Image] · [Diagnostic Centre]" x="0" y="0" width="410.6600036621094" height="320" />
+            <text id="3:1470" name="[Diagnostic Centre]" x="0" y="336" width="410.6600036621094" height="36" />
+            <text id="3:1471" name="[Facility Description]" x="0" y="388" width="410.6600036621094" height="21" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="3:93" name="Appointment CTA" x="0" y="3051" width="1440" height="394">
+        <instance id="3:626" name="Appointment CTA" x="0" y="0" width="1440" height="394" />
+      </frame>
+      <frame id="3:94" name="Footer" x="0" y="3445" width="1440" height="367">
+        <instance id="3:609" name="Footer" x="0" y="0" width="1440" height="367" />
+      </frame>
+    </frame>
+  </section>
+  <section id="3:95" name="09 · Contact" x="9799" y="-34" width="1520" height="2211">
+    <frame id="1:111" name="Contact · Desktop 1440" x="40" y="64" width="1440" height="2308">
+      <frame id="3:96" name="Header" x="0" y="0" width="1440" height="141">
+        <instance id="3:637" name="Header" x="0" y="0" width="1440" height="141" />
+      </frame>
+      <frame id="3:97" name="Page intro" x="0" y="141" width="1440" height="390">
+        <text id="3:674" name="Home  /  Contact" x="80" y="56" width="1280" height="21" />
+        <text id="3:675" name="WE ARE HERE TO HELP" x="80" y="109" width="1280" height="18" />
+        <text id="3:676" name="Let’s make care
+easier to reach." x="80" y="159" width="1280" height="116" />
+        <text id="3:677" name="Connect with [Hospital Name] for appointments, gen" x="80" y="307" width="1280" height="27" />
+      </frame>
+      <frame id="3:98" name="Contact details" x="0" y="531" width="1440" height="389">
+        <frame id="3:1472" name="Grid · Contact information" x="80" y="80" width="1280" height="229">
+          <instance id="3:1473" name="Information card" x="0" y="0" width="410.6600036621094" height="229" />
+          <instance id="3:1477" name="Information card" x="434.6600036621094" y="0" width="410.6600036621094" height="229" />
+          <instance id="3:1481" name="Information card" x="869.3200073242188" y="0" width="410.6600036621094" height="229" />
+        </frame>
+      </frame>
+      <frame id="3:99" name="Contact form and map" x="0" y="920" width="1440" height="1021">
+        <frame id="3:1564" name="Split · Contact and directions" x="80" y="80" width="1280" height="861">
+          <frame id="3:1565" name="Directions and support" x="0" y="0" width="608" height="750">
+            <text id="3:1566" name="FIND YOUR WAY" x="0" y="0" width="608" height="18" />
+            <text id="3:1567" name="We look forward to welcoming you." x="0" y="42" width="608" height="114" />
+            <text id="3:1568" name="[Directions to Hospital] · Add parking, public tra" x="0" y="180" width="608" height="54" />
+            <frame id="3:1569" name="[Map Embed Placeholder]" x="0" y="258" width="608" height="333">
+              <text id="3:1570" name="⌖" x="32" y="32" width="544" height="58" />
+              <text id="3:1571" name="[Hospital Location Map]" x="32" y="114" width="544" height="36" />
+              <text id="3:1572" name="[Hospital Address]
+Replace with the hospital’s map" x="32" y="174" width="544" height="48" />
+              <instance id="3:1573" name="Button" x="32" y="246" width="150" height="55" />
+            </frame>
+            <text id="3:1575" name="[Working Hours]
+[Contact Number] · [Email Address]" x="0" y="615" width="608" height="48" />
+            <text id="3:1576" name="CONNECT WITH US" x="0" y="687" width="608" height="18" />
+            <text id="3:1577" name="Facebook  ↗    Instagram  ↗    LinkedIn  ↗" x="0" y="729" width="608" height="21" />
+          </frame>
+          <instance id="3:1578" name="Contact form · Desktop" x="672" y="0" width="608" height="861" />
+        </frame>
+      </frame>
+      <frame id="3:100" name="Footer" x="0" y="1941" width="1440" height="367">
+        <instance id="3:657" name="Footer" x="0" y="0" width="1440" height="367" />
+      </frame>
+    </frame>
+  </section>
+  <section id="3:101" name="01 · Design System" x="-41" y="-15401" width="1520" height="1463">
+    <frame id="1:112" name="Design System" x="40" y="64" width="1440" height="1335">
+      <text id="3:113" name="Hospital website
+Design foundations" x="64" y="64" width="1312" height="116" />
+      <text id="3:114" name="A presentation-ready, unbranded healthcare sy" x="64" y="212" width="1312" height="27" />
+      <text id="3:104" name="REPLACEABLE PHOTO LIBRARY · DEMO IMAGERY" x="64" y="271" width="330" height="17" />
+      <frame id="3:105" name="Photography library" x="64" y="320" width="1312" height="376">
+        <symbol id="3:106" name="Photo / Care team" x="0" y="0" width="240" height="180" />
+        <symbol id="3:107" name="Photo / Hospital atrium" x="256" y="0" width="240" height="180" />
+        <symbol id="3:108" name="Photo / Diagnostics" x="512" y="0" width="240" height="180" />
+        <symbol id="3:109" name="Photo / Doctor portrait 1" x="768" y="0" width="240" height="180" />
+        <symbol id="3:110" name="Photo / Doctor portrait 2" x="1024" y="0" width="240" height="180" />
+        <symbol id="3:111" name="Photo / Doctor portrait 3" x="0" y="196" width="240" height="180" />
+        <symbol id="3:112" name="Photo / Patient room" x="256" y="196" width="240" height="180" />
+      </frame>
+      <frame id="3:115" name="Color palette" x="64" y="728" width="1312" height="91">
+        <frame id="3:116" name="Blue" x="0" y="0" width="153" height="91">
+          <text id="3:117" name="Blue" x="20" y="20" width="113" height="21" />
+          <text id="3:118" name="#1E6FB8" x="20" y="53" width="113" height="18" />
+        </frame>
+        <frame id="3:119" name="Sky" x="165" y="0" width="153" height="91">
+          <text id="3:120" name="Sky" x="20" y="20" width="113" height="21" />
+          <text id="3:121" name="#E6F1FA" x="20" y="53" width="113" height="18" />
+        </frame>
+        <frame id="3:122" name="White" x="330" y="0" width="153" height="91">
+          <text id="3:123" name="White" x="20" y="20" width="113" height="21" />
+          <text id="3:124" name="#FFFFFF" x="20" y="53" width="113" height="18" />
+        </frame>
+        <frame id="3:125" name="Teal" x="495" y="0" width="153" height="91">
+          <text id="3:126" name="Teal" x="20" y="20" width="113" height="21" />
+          <text id="3:127" name="#17A2A2" x="20" y="53" width="113" height="18" />
+        </frame>
+        <frame id="3:128" name="Deep teal" x="660" y="0" width="153" height="91">
+          <text id="3:129" name="Deep teal" x="20" y="20" width="113" height="21" />
+          <text id="3:130" name="#0F766E" x="20" y="53" width="113" height="18" />
+        </frame>
+        <frame id="3:131" name="Mint" x="825" y="0" width="153" height="91">
+          <text id="3:132" name="Mint" x="20" y="20" width="113" height="21" />
+          <text id="3:133" name="#D8F0EA" x="20" y="53" width="113" height="18" />
+        </frame>
+        <frame id="3:134" name="Gray" x="990" y="0" width="153" height="91">
+          <text id="3:135" name="Gray" x="20" y="20" width="113" height="21" />
+          <text id="3:136" name="#F4F7F8" x="20" y="53" width="113" height="18" />
+        </frame>
+        <frame id="3:137" name="Accent blue" x="1155" y="0" width="153" height="91">
+          <text id="3:138" name="Accent blue" x="20" y="20" width="113" height="21" />
+          <text id="3:139" name="#2B6CB0" x="20" y="53" width="113" height="18" />
+        </frame>
+      </frame>
+      <frame id="3:140" name="Type hierarchy" x="64" y="851" width="1312" height="164">
+        <frame id="3:141" name="Manrope headings" x="32" y="32" width="600" height="94">
+          <text id="3:142" name="Care, clearly communicated." x="0" y="0" width="600" height="57" />
+          <text id="3:143" name="Manrope · Display 64 / H1 52 / H2 38 / H3 24" x="0" y="73" width="600" height="21" />
+        </frame>
+        <frame id="3:144" name="Inter body" x="664" y="32" width="600" height="100">
+          <text id="3:145" name="Readable by design." x="0" y="0" width="600" height="36" />
+          <text id="3:146" name="Inter · Body 18 &amp; 16 / Small 14 / Labels 12
+C" x="0" y="52" width="600" height="48" />
+        </frame>
+      </frame>
+      <text id="3:147" name="SPACE  4 · 8 · 12 · 16 · 24 · 32 · 48 · 64 · " x="64" y="1047" width="1312" height="48" />
+      <text id="3:148" name="CUSTOMISATION
+01  Replace [Hospital Logo], [H" x="64" y="1127" width="1312" height="144" />
+    </frame>
+  </section>
+  <section id="3:102" name="02 · UI Components" x="1599" y="-15401" width="1648" height="13295">
+    <frame id="1:113" name="UI Components" x="40" y="64" width="1568" height="13167">
+      <text id="3:149" name="UI components" x="64" y="64" width="1440" height="58" />
+      <text id="3:150" name="Linked, editable masters · Auto Layout · Resp" x="64" y="154" width="1440" height="27" />
+      <frame id="3:151" name="Actions" x="64" y="213" width="1440" height="55">
+        <frame id="3:158" name="Button" x="0" y="0" width="574" height="55">
+          <symbol id="3:152" name="Style=Primary" x="0" y="0" width="178" height="55" />
+          <symbol id="3:154" name="Style=Secondary" x="198" y="0" width="178" height="55" />
+          <symbol id="3:156" name="Style=Teal" x="396" y="0" width="178" height="55" />
+        </frame>
+      </frame>
+      <frame id="3:159" name="Input masters" x="64" y="300" width="1440" height="111">
+        <frame id="3:175" name="Input field" x="0" y="0" width="1060" height="111">
+          <symbol id="3:160" name="State=Default" x="0" y="0" width="340" height="109" />
+          <symbol id="3:165" name="State=Focus" x="360" y="0" width="340" height="111" />
+          <symbol id="3:170" name="State=Error" x="720" y="0" width="340" height="109" />
+        </frame>
+      </frame>
+      <frame id="3:176" name="Card masters" x="64" y="443" width="1440" height="271">
+        <symbol id="3:177" name="Department card" x="0" y="0" width="400" height="271" />
+        <symbol id="3:183" name="Information card" x="424" y="0" width="400" height="253" />
+        <symbol id="3:187" name="Testimonial card" x="848" y="0" width="400" height="196" />
+      </frame>
+      <frame id="3:191" name="Doctor masters" x="64" y="746" width="1440" height="601">
+        <frame id="3:228" name="Doctor card" x="0" y="0" width="1248" height="601">
+          <symbol id="3:192" name="Photo=1" x="0" y="0" width="400" height="601" />
+          <symbol id="3:204" name="Photo=2" x="424" y="0" width="400" height="601" />
+          <symbol id="3:216" name="Photo=3" x="848" y="0" width="400" height="601" />
+        </frame>
+      </frame>
+      <frame id="3:339" name="Header" x="64" y="1379" width="1440" height="468">
+        <symbol id="3:229" name="Breakpoint=1440" x="0" y="0" width="1440" height="141" />
+        <symbol id="3:273" name="Breakpoint=768" x="0" y="165" width="768" height="141" />
+        <symbol id="3:307" name="Breakpoint=390" x="0" y="330" width="390" height="138" />
+      </frame>
+      <frame id="3:340" name="Footer" x="64" y="1879" width="1440" height="1634">
+        <symbol id="3:249" name="Breakpoint=1440" x="0" y="0" width="1440" height="367" />
+        <symbol id="3:286" name="Breakpoint=768" x="0" y="391" width="768" height="470" />
+        <symbol id="3:318" name="Breakpoint=390" x="0" y="885" width="390" height="749" />
+      </frame>
+      <frame id="3:341" name="Appointment CTA" x="64" y="3545" width="1440" height="1272">
+        <symbol id="3:266" name="Breakpoint=1440" x="0" y="0" width="1440" height="394" />
+        <symbol id="3:300" name="Breakpoint=768" x="0" y="418" width="768" height="355" />
+        <symbol id="3:332" name="Breakpoint=390" x="0" y="797" width="390" height="475" />
+      </frame>
+      <symbol id="3:342" name="Hospital statistics" x="64" y="4849" width="1440" height="158" />
+      <symbol id="3:355" name="Emergency information" x="64" y="5039" width="400" height="215" />
+      <text id="3:1114" name="Appointment forms &amp; states" x="64" y="5286" width="1440" height="57" />
+      <frame id="3:1271" name="Appointment form" x="64" y="5375" width="832" height="3653">
+        <symbol id="3:1115" name="Breakpoint=Desktop" x="0" y="0" width="832" height="1036" />
+        <symbol id="3:1166" name="Breakpoint=Tablet" x="0" y="1060" width="704" height="1036" />
+        <symbol id="3:1217" name="Breakpoint=Mobile" x="0" y="2120" width="342" height="1533" />
+      </frame>
+      <frame id="3:1307" name="Appointment feedback" x="64" y="9060" width="1248" height="566">
+        <symbol id="3:1272" name="State=Validation" x="0" y="0" width="400" height="566" />
+        <symbol id="3:1288" name="State=Confirmation" x="424" y="0" width="400" height="475" />
+        <symbol id="3:1297" name="State=Success" x="848" y="0" width="400" height="534" />
+      </frame>
+      <frame id="3:1563" name="Contact form" x="64" y="9658" width="704" height="2657">
+        <symbol id="3:1485" name="Breakpoint=Desktop" x="0" y="0" width="608" height="861" />
+        <symbol id="3:1511" name="Breakpoint=Tablet" x="0" y="885" width="704" height="861" />
+        <symbol id="3:1537" name="Breakpoint=Mobile" x="0" y="1770" width="342" height="887" />
+      </frame>
+      <symbol id="3:1604" name="Textarea" x="64" y="12347" width="400" height="167" />
+      <symbol id="3:1639" name="Statistics / Tablet" x="64" y="12546" width="704" height="260" />
+      <symbol id="3:1664" name="Statistics / Mobile" x="64" y="12838" width="342" height="265" />
+    </frame>
+  </section>
+  <section id="3:103" name="10 · Responsive Designs" x="-41" y="9740" width="12806" height="13754">
+    <frame id="3:1681" name="Homepage · Tablet 768" x="40" y="64" width="768" height="9402">
+      <frame id="3:1682" name="Header" x="0" y="0" width="768" height="141">
+        <instance id="3:1683" name="Header" x="0" y="0" width="768" height="141" />
+      </frame>
+      <frame id="3:1684" name="Hero" x="0" y="141" width="768" height="1464">
+        <frame id="3:1685" name="Split · Hero" x="32" y="56" width="704" height="922">
+          <frame id="3:1686" name="Hero copy" x="0" y="0" width="704" height="352">
+            <text id="3:1687" name="EXPERT HANDS. HUMAN HEARTS." x="0" y="0" width="704" height="18" />
+            <text id="3:1688" name="Compassionate Care.
+Advanced Healthcare." x="0" y="42" width="704" height="108" />
+            <text id="3:1689" name="At [Hospital Name], we bring medical expertise and" x="0" y="174" width="704" height="54" />
+            <frame id="3:1690" name="Actions · Hero" x="0" y="252" width="704" height="55">
+              <instance id="3:1691" name="Button" x="0" y="0" width="201" height="55" />
+              <instance id="3:1692" name="Button" x="213" y="0" width="176" height="55" />
+            </frame>
+            <text id="3:1693" name="[Hospital Tagline]  ·  Patient-first care, every d" x="0" y="331" width="704" height="21" />
+          </frame>
+          <frame id="3:1694" name="Hero photography" x="0" y="376" width="704" height="546">
+            <rounded-rectangle id="3:1695" name="[Hospital Image] · Compassionate consultation" x="0" y="0" width="704" height="460" />
+            <frame id="3:1696" name="Floating care assurance" x="0" y="460" width="704" height="86">
+              <text id="3:1697" name="✚" x="20" y="20" width="21" height="36" />
+              <frame id="3:1698" name="Care assurance copy" x="57" y="20" width="627" height="46">
+                <text id="3:1699" name="The right care. The right support." x="0" y="0" width="627" height="21" />
+                <text id="3:1700" name="Specialists who put you first." x="0" y="25" width="627" height="21" />
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+        <frame id="3:1701" name="Split · Quick care widget" x="32" y="1002" width="704" height="406">
+          <frame id="3:1702" name="Quick care heading" x="24" y="24" width="656" height="73">
+            <text id="3:1703" name="How can we help you?" x="0" y="0" width="656" height="36" />
+            <text id="3:1704" name="Your care journey starts here." x="0" y="52" width="656" height="21" />
+          </frame>
+          <frame id="3:1705" name="FIND THE RIGHT CARE" x="24" y="121" width="656" height="79">
+            <text id="3:1706" name="FIND THE RIGHT CARE" x="16" y="16" width="624" height="18" />
+            <text id="3:1707" name="Choose a department  ⌄" x="16" y="42" width="624" height="21" />
+          </frame>
+          <frame id="3:1708" name="PLAN YOUR VISIT" x="24" y="224" width="656" height="79">
+            <text id="3:1709" name="PLAN YOUR VISIT" x="16" y="16" width="624" height="18" />
+            <text id="3:1710" name="[Appointment Date]  ⌄" x="16" y="42" width="624" height="21" />
+          </frame>
+          <instance id="3:1711" name="Button" x="24" y="327" width="656" height="55" />
+        </frame>
+      </frame>
+      <frame id="3:1712" name="Statistics" x="0" y="1605" width="768" height="414">
+        <instance id="3:1713" name="Statistics / Tablet" x="32" y="56" width="704" height="260" />
+        <text id="3:1714" name="[Hospital Statistics] · All figures are editable p" x="32" y="340" width="704" height="18" />
+      </frame>
+      <frame id="3:1715" name="Departments" x="0" y="2019" width="768" height="921">
+        <text id="3:1716" name="OUR DEPARTMENTS" x="32" y="56" width="704" height="18" />
+        <text id="3:1717" name="Specialist expertise. Connected care." x="32" y="98" width="704" height="51" />
+        <text id="3:1718" name="From everyday concerns to complex conditions, find" x="32" y="173" width="704" height="27" />
+        <frame id="3:1719" name="Grid · Featured departments" x="32" y="224" width="704" height="562">
+          <instance id="3:1720" name="Department card" x="0" y="0" width="342" height="271" />
+          <instance id="3:1721" name="Department card" x="362" y="0" width="342" height="271" />
+          <instance id="3:1722" name="Department card" x="0" y="291" width="342" height="271" />
+          <instance id="3:1723" name="Department card" x="362" y="291" width="342" height="271" />
+        </frame>
+        <instance id="3:1724" name="Button" x="32" y="810" width="704" height="55" />
+      </frame>
+      <frame id="3:1725" name="Why choose us" x="0" y="2940" width="768" height="1094">
+        <frame id="3:1726" name="Split · Why choose us" x="32" y="56" width="704" height="982">
+          <frame id="3:1727" name="Why care matters" x="0" y="0" width="704" height="480">
+            <text id="3:1728" name="THE WAY WE CARE" x="0" y="0" width="704" height="18" />
+            <text id="3:1729" name="Expertise you trust.
+Care you can feel." x="0" y="34" width="704" height="102" />
+            <text id="3:1730" name="A hospital experience built around what matters mo" x="0" y="152" width="704" height="54" />
+            <text id="3:1731" name="At [Hospital Name], care is more than a treatment." x="0" y="222" width="704" height="48" />
+            <instance id="3:1732" name="Emergency information" x="0" y="286" width="704" height="194" />
+          </frame>
+          <frame id="3:1733" name="Grid · Care commitments" x="0" y="504" width="704" height="478">
+            <instance id="3:1734" name="Information card" x="0" y="0" width="342" height="229" />
+            <instance id="3:1735" name="Information card" x="362" y="0" width="342" height="229" />
+            <instance id="3:1736" name="Information card" x="0" y="249" width="342" height="229" />
+            <instance id="3:1737" name="Information card" x="362" y="249" width="342" height="229" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="3:1738" name="Doctors" x="0" y="4034" width="768" height="1581">
+        <text id="3:1739" name="PEOPLE BEHIND YOUR CARE" x="32" y="56" width="704" height="18" />
+        <text id="3:1740" name="Meet your healthcare partners." x="32" y="98" width="704" height="51" />
+        <text id="3:1741" name="Dedicated specialists. Shared expertise. A persona" x="32" y="173" width="704" height="27" />
+        <frame id="3:1742" name="Grid · Featured doctors" x="32" y="224" width="704" height="1222">
+          <instance id="3:1743" name="Doctor card" x="0" y="0" width="342" height="601" />
+          <instance id="3:1744" name="Doctor card" x="362" y="0" width="342" height="601" />
+          <instance id="3:1745" name="Doctor card" x="0" y="621" width="342" height="601" />
+        </frame>
+        <instance id="3:1746" name="Button" x="32" y="1470" width="704" height="55" />
+      </frame>
+      <frame id="3:1747" name="Infrastructure" x="0" y="5615" width="768" height="963">
+        <frame id="3:1748" name="Split · Infrastructure" x="32" y="56" width="704" height="851">
+          <frame id="3:1749" name="Hospital spaces photo" x="0" y="0" width="704" height="430">
+            <rounded-rectangle id="3:1750" name="[Hospital Image] · Infrastructure" x="0" y="0" width="704" height="430" />
+          </frame>
+          <frame id="3:1751" name="Infrastructure overview" x="0" y="454" width="704" height="397">
+            <text id="3:1752" name="DESIGNED FOR YOUR COMFORT" x="0" y="0" width="704" height="18" />
+            <text id="3:1753" name="Advanced care.
+Thoughtful spaces." x="0" y="42" width="704" height="102" />
+            <text id="3:1754" name="Discover a reassuring environment where modern med" x="0" y="168" width="704" height="54" />
+            <text id="3:1755" name="✓  Advanced diagnostics and treatment spaces
+✓  Co" x="0" y="246" width="704" height="72" />
+            <instance id="3:1756" name="Button" x="0" y="342" width="704" height="55" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="3:1757" name="Testimonials" x="0" y="6578" width="768" height="827">
+        <text id="3:1758" name="PATIENT EXPERIENCES" x="32" y="56" width="704" height="18" />
+        <text id="3:1759" name="Care that makes a difference." x="32" y="98" width="704" height="51" />
+        <text id="3:1760" name="[Patient Testimonial] · Illustrative layout. Repla" x="32" y="173" width="704" height="54" />
+        <frame id="3:1761" name="Grid · Patient stories" x="32" y="251" width="704" height="520">
+          <instance id="3:1762" name="Testimonial card" x="0" y="0" width="342" height="250" />
+          <instance id="3:1763" name="Testimonial card" x="362" y="0" width="342" height="250" />
+          <instance id="3:1764" name="Testimonial card" x="0" y="270" width="342" height="250" />
+        </frame>
+      </frame>
+      <frame id="3:1765" name="Articles" x="0" y="7405" width="768" height="1172">
+        <text id="3:1766" name="HEALTH &amp; WELLBEING" x="32" y="56" width="704" height="18" />
+        <text id="3:1767" name="A little knowledge. A healthier you." x="32" y="98" width="704" height="51" />
+        <text id="3:1768" name="Practical information for everyday wellbeing. Samp" x="32" y="173" width="704" height="27" />
+        <frame id="3:1769" name="Grid · Health articles" x="32" y="224" width="704" height="892">
+          <frame id="3:1770" name="Small habits for a healthier heart" x="0" y="0" width="342" height="436">
+            <rounded-rectangle id="3:1771" name="[Article Image]" x="0" y="0" width="342" height="220" />
+            <frame id="3:1772" name="Article summary" x="0" y="220" width="342" height="216">
+              <text id="3:1773" name="PREVENTIVE HEALTH" x="24" y="24" width="294" height="18" />
+              <text id="3:1774" name="Small habits for a healthier heart" x="24" y="54" width="294" height="72" />
+              <text id="3:1775" name="[Publish Date]  ·  [Reading Time]" x="24" y="138" width="294" height="21" />
+              <text id="3:1776" name="Read article  ↗" x="24" y="171" width="294" height="21" />
+            </frame>
+          </frame>
+          <frame id="3:1777" name="Preparing for your hospital visit" x="362" y="0" width="342" height="436">
+            <rounded-rectangle id="3:1778" name="[Article Image]" x="0" y="0" width="342" height="220" />
+            <frame id="3:1779" name="Article summary" x="0" y="220" width="342" height="216">
+              <text id="3:1780" name="PATIENT GUIDE" x="24" y="24" width="294" height="18" />
+              <text id="3:1781" name="Preparing for your hospital visit" x="24" y="54" width="294" height="72" />
+              <text id="3:1782" name="[Publish Date]  ·  [Reading Time]" x="24" y="138" width="294" height="21" />
+              <text id="3:1783" name="Read article  ↗" x="24" y="171" width="294" height="21" />
+            </frame>
+          </frame>
+          <frame id="3:1784" name="Understanding routine health checks" x="0" y="456" width="342" height="436">
+            <rounded-rectangle id="3:1785" name="[Article Image]" x="0" y="0" width="342" height="220" />
+            <frame id="3:1786" name="Article summary" x="0" y="220" width="342" height="216">
+              <text id="3:1787" name="HEALTH EXPLAINED" x="24" y="24" width="294" height="18" />
+              <text id="3:1788" name="Understanding routine health checks" x="24" y="54" width="294" height="72" />
+              <text id="3:1789" name="[Publish Date]  ·  [Reading Time]" x="24" y="138" width="294" height="21" />
+              <text id="3:1790" name="Read article  ↗" x="24" y="171" width="294" height="21" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="3:1791" name="Appointment CTA" x="0" y="8577" width="768" height="355">
+        <instance id="3:1792" name="Appointment CTA" x="0" y="0" width="768" height="355" />
+      </frame>
+      <frame id="3:1793" name="Footer" x="0" y="8932" width="768" height="470">
+        <instance id="3:1794" name="Footer" x="0" y="0" width="768" height="470" />
+      </frame>
+    </frame>
+    <frame id="3:1978" name="Homepage · Mobile 390" x="856" y="64" width="390" height="12416">
+      <frame id="3:1979" name="Header" x="0" y="0" width="390" height="138">
+        <instance id="3:1980" name="Header" x="0" y="0" width="390" height="138" />
+      </frame>
+      <frame id="3:1981" name="Hero" x="0" y="138" width="390" height="1478">
+        <frame id="3:1982" name="Split · Hero" x="24" y="48" width="342" height="955">
+          <frame id="3:1983" name="Hero copy" x="0" y="0" width="342" height="545">
+            <text id="3:1984" name="EXPERT HANDS. HUMAN HEARTS." x="0" y="0" width="342" height="18" />
+            <text id="3:1985" name="Compassionate Care.
+Advanced Healthcare." x="0" y="42" width="342" height="180" />
+            <text id="3:1986" name="At [Hospital Name], we bring medical expertise and" x="0" y="246" width="342" height="96" />
+            <frame id="3:1987" name="Actions · Hero" x="0" y="366" width="342" height="134">
+              <instance id="3:1988" name="Button" x="0" y="0" width="342" height="55" />
+              <instance id="3:1989" name="Button" x="0" y="79" width="342" height="55" />
+            </frame>
+            <text id="3:1990" name="[Hospital Tagline]  ·  Patient-first care, every d" x="0" y="524" width="342" height="21" />
+          </frame>
+          <frame id="3:1991" name="Hero photography" x="0" y="569" width="342" height="386">
+            <rounded-rectangle id="3:1992" name="[Hospital Image] · Compassionate consultation" x="0" y="0" width="342" height="300" />
+            <frame id="3:1993" name="Floating care assurance" x="0" y="300" width="342" height="86">
+              <text id="3:1994" name="✚" x="20" y="20" width="21" height="33" />
+              <frame id="3:1995" name="Care assurance copy" x="57" y="20" width="265" height="46">
+                <text id="3:1996" name="The right care. The right support." x="0" y="0" width="265" height="21" />
+                <text id="3:1997" name="Specialists who put you first." x="0" y="25" width="265" height="21" />
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+        <frame id="3:1998" name="Split · Quick care widget" x="24" y="1027" width="342" height="403">
+          <frame id="3:1999" name="Quick care heading" x="24" y="24" width="294" height="70">
+            <text id="3:2000" name="How can we help you?" x="0" y="0" width="294" height="33" />
+            <text id="3:2001" name="Your care journey starts here." x="0" y="49" width="294" height="21" />
+          </frame>
+          <frame id="3:2002" name="FIND THE RIGHT CARE" x="24" y="118" width="294" height="79">
+            <text id="3:2003" name="FIND THE RIGHT CARE" x="16" y="16" width="262" height="18" />
+            <text id="3:2004" name="Choose a department  ⌄" x="16" y="42" width="262" height="21" />
+          </frame>
+          <frame id="3:2005" name="PLAN YOUR VISIT" x="24" y="221" width="294" height="79">
+            <text id="3:2006" name="PLAN YOUR VISIT" x="16" y="16" width="262" height="18" />
+            <text id="3:2007" name="[Appointment Date]  ⌄" x="16" y="42" width="262" height="21" />
+          </frame>
+          <instance id="3:2008" name="Button" x="24" y="324" width="294" height="55" />
+        </frame>
+      </frame>
+      <frame id="3:2009" name="Statistics" x="0" y="1616" width="390" height="421">
+        <instance id="3:2010" name="Statistics / Mobile" x="24" y="48" width="342" height="265" />
+        <text id="3:2011" name="[Hospital Statistics] · All figures are editable p" x="24" y="337" width="342" height="36" />
+      </frame>
+      <frame id="3:2012" name="Departments" x="0" y="2037" width="390" height="1559">
+        <text id="3:2013" name="OUR DEPARTMENTS" x="24" y="48" width="342" height="18" />
+        <text id="3:2014" name="Specialist expertise. Connected care." x="24" y="90" width="342" height="90" />
+        <text id="3:2015" name="From everyday concerns to complex conditions, find" x="24" y="204" width="342" height="48" />
+        <frame id="3:2016" name="Grid · Featured departments" x="24" y="276" width="342" height="1156">
+          <instance id="3:2017" name="Department card" x="0" y="0" width="342" height="271" />
+          <instance id="3:2018" name="Department card" x="0" y="295" width="342" height="271" />
+          <instance id="3:2019" name="Department card" x="0" y="590" width="342" height="271" />
+          <instance id="3:2020" name="Department card" x="0" y="885" width="342" height="271" />
+        </frame>
+        <instance id="3:2021" name="Button" x="24" y="1456" width="342" height="55" />
+      </frame>
+      <frame id="3:2022" name="Why choose us" x="0" y="3596" width="390" height="1663">
+        <frame id="3:2023" name="Split · Why choose us" x="24" y="48" width="342" height="1567">
+          <frame id="3:2024" name="Why care matters" x="0" y="0" width="342" height="555">
+            <text id="3:2025" name="THE WAY WE CARE" x="0" y="0" width="342" height="18" />
+            <text id="3:2026" name="Expertise you trust.
+Care you can feel." x="0" y="34" width="342" height="90" />
+            <text id="3:2027" name="A hospital experience built around what matters mo" x="0" y="140" width="342" height="72" />
+            <text id="3:2028" name="At [Hospital Name], care is more than a treatment." x="0" y="228" width="342" height="96" />
+            <instance id="3:2029" name="Emergency information" x="0" y="340" width="342" height="215" />
+          </frame>
+          <frame id="3:2030" name="Grid · Care commitments" x="0" y="579" width="342" height="988">
+            <instance id="3:2031" name="Information card" x="0" y="0" width="342" height="229" />
+            <instance id="3:2032" name="Information card" x="0" y="253" width="342" height="229" />
+            <instance id="3:2033" name="Information card" x="0" y="506" width="342" height="229" />
+            <instance id="3:2034" name="Information card" x="0" y="759" width="342" height="229" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="3:2035" name="Doctors" x="0" y="5259" width="390" height="2254">
+        <text id="3:2036" name="PEOPLE BEHIND YOUR CARE" x="24" y="48" width="342" height="18" />
+        <text id="3:2037" name="Meet your healthcare partners." x="24" y="90" width="342" height="90" />
+        <text id="3:2038" name="Dedicated specialists. Shared expertise. A persona" x="24" y="204" width="342" height="48" />
+        <frame id="3:2039" name="Grid · Featured doctors" x="24" y="276" width="342" height="1851">
+          <instance id="3:2040" name="Doctor card" x="0" y="0" width="342" height="601" />
+          <instance id="3:2041" name="Doctor card" x="0" y="625" width="342" height="601" />
+          <instance id="3:2042" name="Doctor card" x="0" y="1250" width="342" height="601" />
+        </frame>
+        <instance id="3:2043" name="Button" x="24" y="2151" width="342" height="55" />
+      </frame>
+      <frame id="3:2044" name="Infrastructure" x="0" y="7513" width="390" height="871">
+        <frame id="3:2045" name="Split · Infrastructure" x="24" y="48" width="342" height="775">
+          <frame id="3:2046" name="Hospital spaces photo" x="0" y="0" width="342" height="300">
+            <rounded-rectangle id="3:2047" name="[Hospital Image] · Infrastructure" x="0" y="0" width="342" height="300" />
+          </frame>
+          <frame id="3:2048" name="Infrastructure overview" x="0" y="324" width="342" height="451">
+            <text id="3:2049" name="DESIGNED FOR YOUR COMFORT" x="0" y="0" width="342" height="18" />
+            <text id="3:2050" name="Advanced care.
+Thoughtful spaces." x="0" y="42" width="342" height="90" />
+            <text id="3:2051" name="Discover a reassuring environment where modern med" x="0" y="156" width="342" height="72" />
+            <text id="3:2052" name="✓  Advanced diagnostics and treatment spaces
+✓  Co" x="0" y="252" width="342" height="120" />
+            <instance id="3:2053" name="Button" x="0" y="396" width="342" height="55" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="3:2054" name="Testimonials" x="0" y="8384" width="390" height="1146">
+        <text id="3:2055" name="PATIENT EXPERIENCES" x="24" y="48" width="342" height="18" />
+        <text id="3:2056" name="Care that makes a difference." x="24" y="90" width="342" height="90" />
+        <text id="3:2057" name="[Patient Testimonial] · Illustrative layout. Repla" x="24" y="204" width="342" height="72" />
+        <frame id="3:2058" name="Grid · Patient stories" x="24" y="300" width="342" height="798">
+          <instance id="3:2059" name="Testimonial card" x="0" y="0" width="342" height="250" />
+          <instance id="3:2060" name="Testimonial card" x="0" y="274" width="342" height="250" />
+          <instance id="3:2061" name="Testimonial card" x="0" y="548" width="342" height="250" />
+        </frame>
+      </frame>
+      <frame id="3:2062" name="Articles" x="0" y="9530" width="390" height="1662">
+        <text id="3:2063" name="HEALTH &amp; WELLBEING" x="24" y="48" width="342" height="18" />
+        <text id="3:2064" name="A little knowledge. A healthier you." x="24" y="90" width="342" height="90" />
+        <text id="3:2065" name="Practical information for everyday wellbeing. Samp" x="24" y="204" width="342" height="48" />
+        <frame id="3:2066" name="Grid · Health articles" x="24" y="276" width="342" height="1338">
+          <frame id="3:2067" name="Small habits for a healthier heart" x="0" y="0" width="342" height="430">
+            <rounded-rectangle id="3:2068" name="[Article Image]" x="0" y="0" width="342" height="220" />
+            <frame id="3:2069" name="Article summary" x="0" y="220" width="342" height="210">
+              <text id="3:2070" name="PREVENTIVE HEALTH" x="24" y="24" width="294" height="18" />
+              <text id="3:2071" name="Small habits for a healthier heart" x="24" y="54" width="294" height="66" />
+              <text id="3:2072" name="[Publish Date]  ·  [Reading Time]" x="24" y="132" width="294" height="21" />
+              <text id="3:2073" name="Read article  ↗" x="24" y="165" width="294" height="21" />
+            </frame>
+          </frame>
+          <frame id="3:2074" name="Preparing for your hospital visit" x="0" y="454" width="342" height="430">
+            <rounded-rectangle id="3:2075" name="[Article Image]" x="0" y="0" width="342" height="220" />
+            <frame id="3:2076" name="Article summary" x="0" y="220" width="342" height="210">
+              <text id="3:2077" name="PATIENT GUIDE" x="24" y="24" width="294" height="18" />
+              <text id="3:2078" name="Preparing for your hospital visit" x="24" y="54" width="294" height="66" />
+              <text id="3:2079" name="[Publish Date]  ·  [Reading Time]" x="24" y="132" width="294" height="21" />
+              <text id="3:2080" name="Read article  ↗" x="24" y="165" width="294" height="21" />
+            </frame>
+          </frame>
+          <frame id="3:2081" name="Understanding routine health checks" x="0" y="908" width="342" height="430">
+            <rounded-rectangle id="3:2082" name="[Article Image]" x="0" y="0" width="342" height="220" />
+            <frame id="3:2083" name="Article summary" x="0" y="220" width="342" height="210">
+              <text id="3:2084" name="HEALTH EXPLAINED" x="24" y="24" width="294" height="18" />
+              <text id="3:2085" name="Understanding routine health checks" x="24" y="54" width="294" height="66" />
+              <text id="3:2086" name="[Publish Date]  ·  [Reading Time]" x="24" y="132" width="294" height="21" />
+              <text id="3:2087" name="Read article  ↗" x="24" y="165" width="294" height="21" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="3:2088" name="Appointment CTA" x="0" y="11192" width="390" height="475">
+        <instance id="3:2089" name="Appointment CTA" x="0" y="0" width="390" height="475" />
+      </frame>
+      <frame id="3:2090" name="Footer" x="0" y="11667" width="390" height="749">
+        <instance id="3:2091" name="Footer" x="0" y="0" width="390" height="749" />
+      </frame>
+    </frame>
+    <frame id="3:2273" name="About Hospital · Tablet 768" x="1680" y="64" width="768" height="5698">
+      <frame id="3:2274" name="Header" x="0" y="0" width="768" height="141">
+        <instance id="3:2275" name="Header" x="0" y="0" width="768" height="141" />
+      </frame>
+      <frame id="3:2276" name="Page intro" x="0" y="141" width="768" height="375">
+        <text id="3:2277" name="Home  /  About" x="32" y="56" width="704" height="21" />
+        <text id="3:2278" name="OUR STORY" x="32" y="101" width="704" height="18" />
+        <text id="3:2279" name="Better care begins
+with a shared purpose." x="32" y="143" width="704" height="98" />
+        <text id="3:2280" name="Get to know [Hospital Name] — our people, our appr" x="32" y="265" width="704" height="54" />
+      </frame>
+      <frame id="3:2281" name="Introduction" x="0" y="516" width="768" height="961">
+        <frame id="3:2282" name="Split · Introduction" x="32" y="56" width="704" height="849">
+          <frame id="3:2283" name="Our hospital image" x="0" y="0" width="704" height="460">
+            <rounded-rectangle id="3:2284" name="[Hospital Image] · Our hospital" x="0" y="0" width="704" height="460" />
+          </frame>
+          <frame id="3:2285" name="Hospital introduction" x="0" y="484" width="704" height="365">
+            <text id="3:2286" name="[HOSPITAL NAME]" x="0" y="0" width="704" height="18" />
+            <text id="3:2287" name="A tradition of care.
+A future of possibilities." x="0" y="34" width="704" height="102" />
+            <text id="3:2288" name="[Hospital Introduction]" x="0" y="152" width="704" height="27" />
+            <text id="3:2289" name="Built on a belief that good healthcare should feel" x="0" y="195" width="704" height="48" />
+            <text id="3:2290" name="OUR JOURNEY" x="0" y="259" width="704" height="18" />
+            <text id="3:2291" name="[Founding Year] — [Hospital History]
+[Milestone Ye" x="0" y="293" width="704" height="72" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="3:2292" name="Mission and vision" x="0" y="1477" width="768" height="506">
+        <text id="3:2293" name="OUR PURPOSE" x="32" y="56" width="704" height="18" />
+        <text id="3:2294" name="Guided by people. Driven by care." x="32" y="98" width="704" height="51" />
+        <frame id="3:2295" name="Grid · Mission and vision" x="32" y="173" width="704" height="277">
+          <instance id="3:2296" name="Information card" x="0" y="0" width="342" height="277" />
+          <instance id="3:2297" name="Information card" x="362" y="0" width="342" height="277" />
+        </frame>
+      </frame>
+      <frame id="3:2298" name="Core values" x="0" y="1983" width="768" height="707">
+        <text id="3:2299" name="WHAT WE STAND FOR" x="32" y="56" width="704" height="18" />
+        <text id="3:2300" name="Values that shape every interaction." x="32" y="98" width="704" height="51" />
+        <frame id="3:2301" name="Grid · Core values" x="32" y="173" width="704" height="478">
+          <instance id="3:2302" name="Information card" x="0" y="0" width="342" height="229" />
+          <instance id="3:2303" name="Information card" x="362" y="0" width="342" height="229" />
+          <instance id="3:2304" name="Information card" x="0" y="249" width="342" height="229" />
+        </frame>
+      </frame>
+      <frame id="3:2305" name="Medical excellence" x="0" y="2690" width="768" height="833">
+        <text id="3:2306" name="MEDICAL EXCELLENCE" x="32" y="56" width="704" height="18" />
+        <text id="3:2307" name="Progress with a purpose." x="32" y="98" width="704" height="51" />
+        <text id="3:2308" name="Our approach connects specialist expertise, modern" x="32" y="173" width="704" height="54" />
+        <frame id="3:2309" name="Grid · Achievements" x="32" y="251" width="704" height="526">
+          <instance id="3:2310" name="Information card" x="0" y="0" width="342" height="229" />
+          <instance id="3:2311" name="Information card" x="362" y="0" width="342" height="253" />
+          <instance id="3:2312" name="Information card" x="0" y="273" width="342" height="253" />
+        </frame>
+      </frame>
+      <frame id="3:2313" name="Leadership" x="0" y="3523" width="768" height="1350">
+        <text id="3:2314" name="OUR LEADERSHIP" x="32" y="56" width="704" height="18" />
+        <text id="3:2315" name="People who lead with purpose." x="32" y="98" width="704" height="51" />
+        <text id="3:2316" name="[Leadership Introduction] · Replace with approved " x="32" y="173" width="704" height="27" />
+        <frame id="3:2317" name="Grid · Leadership team" x="32" y="224" width="704" height="1070">
+          <frame id="3:2318" name="[Leader Name] · Leadership profile" x="0" y="0" width="342" height="525">
+            <rounded-rectangle id="3:2319" name="[Leadership Photograph]" x="0" y="0" width="342" height="300" />
+            <frame id="3:2320" name="Leadership biography" x="0" y="300" width="342" height="225">
+              <text id="3:2321" name="[Leader Name]" x="24" y="24" width="294" height="36" />
+              <text id="3:2322" name="[Leadership Role]" x="24" y="72" width="294" height="21" />
+              <text id="3:2323" name="[Leadership Biography] · A short introduction to e" x="24" y="105" width="294" height="96" />
+            </frame>
+          </frame>
+          <frame id="3:2324" name="[Leader Name] · Leadership profile" x="362" y="0" width="342" height="525">
+            <rounded-rectangle id="3:2325" name="[Leadership Photograph]" x="0" y="0" width="342" height="300" />
+            <frame id="3:2326" name="Leadership biography" x="0" y="300" width="342" height="225">
+              <text id="3:2327" name="[Leader Name]" x="24" y="24" width="294" height="36" />
+              <text id="3:2328" name="[Leadership Role]" x="24" y="72" width="294" height="21" />
+              <text id="3:2329" name="[Leadership Biography] · A short introduction to e" x="24" y="105" width="294" height="96" />
+            </frame>
+          </frame>
+          <frame id="3:2330" name="[Leader Name] · Leadership profile" x="0" y="545" width="342" height="525">
+            <rounded-rectangle id="3:2331" name="[Leadership Photograph]" x="0" y="0" width="342" height="300" />
+            <frame id="3:2332" name="Leadership biography" x="0" y="300" width="342" height="225">
+              <text id="3:2333" name="[Leader Name]" x="24" y="24" width="294" height="36" />
+              <text id="3:2334" name="[Leadership Role]" x="24" y="72" width="294" height="21" />
+              <text id="3:2335" name="[Leadership Biography] · A short introduction to e" x="24" y="105" width="294" height="96" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="3:2336" name="Appointment CTA" x="0" y="4873" width="768" height="355">
+        <instance id="3:2337" name="Appointment CTA" x="0" y="0" width="768" height="355" />
+      </frame>
+      <frame id="3:2338" name="Footer" x="0" y="5228" width="768" height="470">
+        <instance id="3:2339" name="Footer" x="0" y="0" width="768" height="470" />
+      </frame>
+    </frame>
+    <frame id="3:2437" name="About Hospital · Mobile 390" x="2496" y="64" width="390" height="7465">
+      <frame id="3:2438" name="Header" x="0" y="0" width="390" height="138">
+        <instance id="3:2439" name="Header" x="0" y="0" width="390" height="138" />
+      </frame>
+      <frame id="3:2440" name="Page intro" x="0" y="138" width="390" height="399">
+        <text id="3:2441" name="Home  /  About" x="24" y="48" width="342" height="21" />
+        <text id="3:2442" name="OUR STORY" x="24" y="93" width="342" height="18" />
+        <text id="3:2443" name="Better care begins
+with a shared purpose." x="24" y="135" width="342" height="120" />
+        <text id="3:2444" name="Get to know [Hospital Name] — our people, our appr" x="24" y="279" width="342" height="72" />
+      </frame>
+      <frame id="3:2445" name="Introduction" x="0" y="537" width="390" height="818">
+        <frame id="3:2446" name="Split · Introduction" x="24" y="48" width="342" height="722">
+          <frame id="3:2447" name="Our hospital image" x="0" y="0" width="342" height="300">
+            <rounded-rectangle id="3:2448" name="[Hospital Image] · Our hospital" x="0" y="0" width="342" height="300" />
+          </frame>
+          <frame id="3:2449" name="Hospital introduction" x="0" y="324" width="342" height="398">
+            <text id="3:2450" name="[HOSPITAL NAME]" x="0" y="0" width="342" height="18" />
+            <text id="3:2451" name="A tradition of care.
+A future of possibilities." x="0" y="34" width="342" height="90" />
+            <text id="3:2452" name="[Hospital Introduction]" x="0" y="140" width="342" height="24" />
+            <text id="3:2453" name="Built on a belief that good healthcare should feel" x="0" y="180" width="342" height="96" />
+            <text id="3:2454" name="OUR JOURNEY" x="0" y="292" width="342" height="18" />
+            <text id="3:2455" name="[Founding Year] — [Hospital History]
+[Milestone Ye" x="0" y="326" width="342" height="72" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="3:2456" name="Mission and vision" x="0" y="1355" width="390" height="830">
+        <text id="3:2457" name="OUR PURPOSE" x="24" y="48" width="342" height="18" />
+        <text id="3:2458" name="Guided by people. Driven by care." x="24" y="90" width="342" height="90" />
+        <frame id="3:2459" name="Grid · Mission and vision" x="24" y="204" width="342" height="578">
+          <instance id="3:2460" name="Information card" x="0" y="0" width="342" height="277" />
+          <instance id="3:2461" name="Information card" x="0" y="301" width="342" height="277" />
+        </frame>
+      </frame>
+      <frame id="3:2462" name="Core values" x="0" y="2185" width="390" height="987">
+        <text id="3:2463" name="WHAT WE STAND FOR" x="24" y="48" width="342" height="18" />
+        <text id="3:2464" name="Values that shape every interaction." x="24" y="90" width="342" height="90" />
+        <frame id="3:2465" name="Grid · Core values" x="24" y="204" width="342" height="735">
+          <instance id="3:2466" name="Information card" x="0" y="0" width="342" height="229" />
+          <instance id="3:2467" name="Information card" x="0" y="253" width="342" height="229" />
+          <instance id="3:2468" name="Information card" x="0" y="506" width="342" height="229" />
+        </frame>
+      </frame>
+      <frame id="3:2469" name="Medical excellence" x="0" y="3172" width="390" height="1131">
+        <text id="3:2470" name="MEDICAL EXCELLENCE" x="24" y="48" width="342" height="18" />
+        <text id="3:2471" name="Progress with a purpose." x="24" y="90" width="342" height="90" />
+        <text id="3:2472" name="Our approach connects specialist expertise, modern" x="24" y="204" width="342" height="72" />
+        <frame id="3:2473" name="Grid · Achievements" x="24" y="300" width="342" height="783">
+          <instance id="3:2474" name="Information card" x="0" y="0" width="342" height="229" />
+          <instance id="3:2475" name="Information card" x="0" y="253" width="342" height="253" />
+          <instance id="3:2476" name="Information card" x="0" y="530" width="342" height="253" />
+        </frame>
+      </frame>
+      <frame id="3:2477" name="Leadership" x="0" y="4303" width="390" height="1938">
+        <text id="3:2478" name="OUR LEADERSHIP" x="24" y="48" width="342" height="18" />
+        <text id="3:2479" name="People who lead with purpose." x="24" y="90" width="342" height="90" />
+        <text id="3:2480" name="[Leadership Introduction] · Replace with approved " x="24" y="204" width="342" height="48" />
+        <frame id="3:2481" name="Grid · Leadership team" x="24" y="276" width="342" height="1614">
+          <frame id="3:2482" name="[Leader Name] · Leadership profile" x="0" y="0" width="342" height="522">
+            <rounded-rectangle id="3:2483" name="[Leadership Photograph]" x="0" y="0" width="342" height="300" />
+            <frame id="3:2484" name="Leadership biography" x="0" y="300" width="342" height="222">
+              <text id="3:2485" name="[Leader Name]" x="24" y="24" width="294" height="33" />
+              <text id="3:2486" name="[Leadership Role]" x="24" y="69" width="294" height="21" />
+              <text id="3:2487" name="[Leadership Biography] · A short introduction to e" x="24" y="102" width="294" height="96" />
+            </frame>
+          </frame>
+          <frame id="3:2488" name="[Leader Name] · Leadership profile" x="0" y="546" width="342" height="522">
+            <rounded-rectangle id="3:2489" name="[Leadership Photograph]" x="0" y="0" width="342" height="300" />
+            <frame id="3:2490" name="Leadership biography" x="0" y="300" width="342" height="222">
+              <text id="3:2491" name="[Leader Name]" x="24" y="24" width="294" height="33" />
+              <text id="3:2492" name="[Leadership Role]" x="24" y="69" width="294" height="21" />
+              <text id="3:2493" name="[Leadership Biography] · A short introduction to e" x="24" y="102" width="294" height="96" />
+            </frame>
+          </frame>
+          <frame id="3:2494" name="[Leader Name] · Leadership profile" x="0" y="1092" width="342" height="522">
+            <rounded-rectangle id="3:2495" name="[Leadership Photograph]" x="0" y="0" width="342" height="300" />
+            <frame id="3:2496" name="Leadership biography" x="0" y="300" width="342" height="222">
+              <text id="3:2497" name="[Leader Name]" x="24" y="24" width="294" height="33" />
+              <text id="3:2498" name="[Leadership Role]" x="24" y="69" width="294" height="21" />
+              <text id="3:2499" name="[Leadership Biography] · A short introduction to e" x="24" y="102" width="294" height="96" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="3:2500" name="Appointment CTA" x="0" y="6241" width="390" height="475">
+        <instance id="3:2501" name="Appointment CTA" x="0" y="0" width="390" height="475" />
+      </frame>
+      <frame id="3:2502" name="Footer" x="0" y="6716" width="390" height="749">
+        <instance id="3:2503" name="Footer" x="0" y="0" width="390" height="749" />
+      </frame>
+    </frame>
+    <frame id="3:2599" name="Departments · Tablet 768" x="3320" y="64" width="768" height="3747">
+      <frame id="3:2600" name="Header" x="0" y="0" width="768" height="141">
+        <instance id="3:2601" name="Header" x="0" y="0" width="768" height="141" />
+      </frame>
+      <frame id="3:2602" name="Page intro" x="0" y="141" width="768" height="348">
+        <text id="3:2603" name="Home  /  Departments" x="32" y="56" width="704" height="21" />
+        <text id="3:2604" name="SPECIALIST CARE" x="32" y="101" width="704" height="18" />
+        <text id="3:2605" name="Expertise for every
+stage of life." x="32" y="143" width="704" height="98" />
+        <text id="3:2606" name="Explore our medical departments and find the right" x="32" y="265" width="704" height="27" />
+      </frame>
+      <frame id="3:2607" name="Department directory" x="0" y="489" width="768" height="1948">
+        <frame id="3:2608" name="Split · Department search" x="32" y="56" width="704" height="236">
+          <instance id="3:2609" name="Input field" x="24" y="24" width="656" height="109" />
+          <instance id="3:2610" name="Button" x="24" y="157" width="656" height="55" />
+        </frame>
+        <text id="3:2611" name="9 departments  ·  Sample specialities — fully edit" x="32" y="316" width="704" height="21" />
+        <frame id="3:2612" name="Grid · All departments" x="32" y="361" width="704" height="1531">
+          <instance id="3:2613" name="Department card" x="0" y="0" width="342" height="295" />
+          <instance id="3:2614" name="Department card" x="362" y="0" width="342" height="271" />
+          <instance id="3:2615" name="Department card" x="0" y="315" width="342" height="295" />
+          <instance id="3:2616" name="Department card" x="362" y="315" width="342" height="271" />
+          <instance id="3:2617" name="Department card" x="0" y="630" width="342" height="271" />
+          <instance id="3:2618" name="Department card" x="362" y="630" width="342" height="271" />
+          <instance id="3:2619" name="Department card" x="0" y="921" width="342" height="271" />
+          <instance id="3:2620" name="Department card" x="362" y="921" width="342" height="295" />
+          <instance id="3:2621" name="Department card" x="0" y="1236" width="342" height="295" />
+        </frame>
+      </frame>
+      <frame id="3:2622" name="Care guidance" x="0" y="2437" width="768" height="485">
+        <frame id="3:2623" name="Split · Care guidance" x="32" y="56" width="704" height="373">
+          <frame id="3:2624" name="Care guidance copy" x="0" y="0" width="704" height="155">
+            <text id="3:2625" name="NOT SURE WHERE TO START?" x="0" y="0" width="704" height="18" />
+            <text id="3:2626" name="We can help you find your next step." x="0" y="34" width="704" height="51" />
+            <text id="3:2627" name="Share your concern with our care team. We will gui" x="0" y="101" width="704" height="54" />
+          </frame>
+          <instance id="3:2628" name="Emergency information" x="0" y="179" width="704" height="194" />
+        </frame>
+      </frame>
+      <frame id="3:2629" name="Appointment CTA" x="0" y="2922" width="768" height="355">
+        <instance id="3:2630" name="Appointment CTA" x="0" y="0" width="768" height="355" />
+      </frame>
+      <frame id="3:2631" name="Footer" x="0" y="3277" width="768" height="470">
+        <instance id="3:2632" name="Footer" x="0" y="0" width="768" height="470" />
+      </frame>
+    </frame>
+    <frame id="3:2760" name="Departments · Mobile 390" x="4136" y="64" width="390" height="5393">
+      <frame id="3:2761" name="Header" x="0" y="0" width="390" height="138">
+        <instance id="3:2762" name="Header" x="0" y="0" width="390" height="138" />
+      </frame>
+      <frame id="3:2763" name="Page intro" x="0" y="138" width="390" height="335">
+        <text id="3:2764" name="Home  /  Departments" x="24" y="48" width="342" height="21" />
+        <text id="3:2765" name="SPECIALIST CARE" x="24" y="93" width="342" height="18" />
+        <text id="3:2766" name="Expertise for every
+stage of life." x="24" y="135" width="342" height="80" />
+        <text id="3:2767" name="Explore our medical departments and find the right" x="24" y="239" width="342" height="48" />
+      </frame>
+      <frame id="3:2768" name="Department directory" x="0" y="473" width="390" height="3149">
+        <frame id="3:2769" name="Split · Department search" x="24" y="48" width="342" height="236">
+          <instance id="3:2770" name="Input field" x="24" y="24" width="294" height="109" />
+          <instance id="3:2771" name="Button" x="24" y="157" width="294" height="55" />
+        </frame>
+        <text id="3:2772" name="9 departments  ·  Sample specialities — fully edit" x="24" y="308" width="342" height="42" />
+        <frame id="3:2773" name="Grid · All departments" x="24" y="374" width="342" height="2727">
+          <instance id="3:2774" name="Department card" x="0" y="0" width="342" height="295" />
+          <instance id="3:2775" name="Department card" x="0" y="319" width="342" height="271" />
+          <instance id="3:2776" name="Department card" x="0" y="614" width="342" height="295" />
+          <instance id="3:2777" name="Department card" x="0" y="933" width="342" height="271" />
+          <instance id="3:2778" name="Department card" x="0" y="1228" width="342" height="271" />
+          <instance id="3:2779" name="Department card" x="0" y="1523" width="342" height="271" />
+          <instance id="3:2780" name="Department card" x="0" y="1818" width="342" height="271" />
+          <instance id="3:2781" name="Department card" x="0" y="2113" width="342" height="295" />
+          <instance id="3:2782" name="Department card" x="0" y="2432" width="342" height="295" />
+        </frame>
+      </frame>
+      <frame id="3:2783" name="Care guidance" x="0" y="3622" width="390" height="547">
+        <frame id="3:2784" name="Split · Care guidance" x="24" y="48" width="342" height="451">
+          <frame id="3:2785" name="Care guidance copy" x="0" y="0" width="342" height="212">
+            <text id="3:2786" name="NOT SURE WHERE TO START?" x="0" y="0" width="342" height="18" />
+            <text id="3:2787" name="We can help you find your next step." x="0" y="34" width="342" height="90" />
+            <text id="3:2788" name="Share your concern with our care team. We will gui" x="0" y="140" width="342" height="72" />
+          </frame>
+          <instance id="3:2789" name="Emergency information" x="0" y="236" width="342" height="215" />
+        </frame>
+      </frame>
+      <frame id="3:2790" name="Appointment CTA" x="0" y="4169" width="390" height="475">
+        <instance id="3:2791" name="Appointment CTA" x="0" y="0" width="390" height="475" />
+      </frame>
+      <frame id="3:2792" name="Footer" x="0" y="4644" width="390" height="749">
+        <instance id="3:2793" name="Footer" x="0" y="0" width="390" height="749" />
+      </frame>
+    </frame>
+    <frame id="3:2919" name="Doctors · Tablet 768" x="4960" y="64" width="768" height="3813">
+      <frame id="3:2920" name="Header" x="0" y="0" width="768" height="141">
+        <instance id="3:2921" name="Header" x="0" y="0" width="768" height="141" />
+      </frame>
+      <frame id="3:2922" name="Page intro" x="0" y="141" width="768" height="375">
+        <text id="3:2923" name="Home  /  Doctors" x="32" y="56" width="704" height="21" />
+        <text id="3:2924" name="MEET YOUR CARE TEAM" x="32" y="101" width="704" height="18" />
+        <text id="3:2925" name="Experienced minds.
+Compassionate people." x="32" y="143" width="704" height="98" />
+        <text id="3:2926" name="Find a specialist who listens, understands and hel" x="32" y="265" width="704" height="54" />
+      </frame>
+      <frame id="3:2927" name="Doctor directory" x="0" y="516" width="768" height="2472">
+        <frame id="3:2928" name="Split · Doctor search" x="32" y="56" width="704" height="369">
+          <instance id="3:2929" name="Input field" x="24" y="24" width="656" height="109" />
+          <instance id="3:2930" name="Input field" x="24" y="157" width="656" height="109" />
+          <instance id="3:2931" name="Button" x="24" y="290" width="656" height="55" />
+        </frame>
+        <text id="3:2932" name="6 specialist profiles  ·  Sample directory" x="32" y="449" width="704" height="21" />
+        <frame id="3:2933" name="Grid · Doctor directory" x="32" y="494" width="704" height="1843">
+          <instance id="3:2934" name="Doctor card" x="0" y="0" width="342" height="601" />
+          <instance id="3:2935" name="Doctor card" x="362" y="0" width="342" height="601" />
+          <instance id="3:2936" name="Doctor card" x="0" y="621" width="342" height="601" />
+          <instance id="3:2937" name="Doctor card" x="362" y="621" width="342" height="601" />
+          <instance id="3:2938" name="Doctor card" x="0" y="1242" width="342" height="601" />
+          <instance id="3:2939" name="Doctor card" x="362" y="1242" width="342" height="601" />
+        </frame>
+        <frame id="3:2940" name="Actions · Directory pagination" x="32" y="2361" width="704" height="55">
+          <instance id="3:2941" name="Button" x="0" y="0" width="110" height="55" />
+          <text id="3:2942" name="Page 1 of 1" x="122" y="0" width="72" height="21" />
+          <instance id="3:2943" name="Button" x="206" y="0" width="83" height="55" />
+        </frame>
+      </frame>
+      <frame id="3:2944" name="Appointment CTA" x="0" y="2988" width="768" height="355">
+        <instance id="3:2945" name="Appointment CTA" x="0" y="0" width="768" height="355" />
+      </frame>
+      <frame id="3:2946" name="Footer" x="0" y="3343" width="768" height="470">
+        <instance id="3:2947" name="Footer" x="0" y="0" width="768" height="470" />
+      </frame>
+    </frame>
+    <frame id="3:3098" name="Doctors · Mobile 390" x="5776" y="64" width="390" height="6248">
+      <frame id="3:3099" name="Header" x="0" y="0" width="390" height="138">
+        <instance id="3:3100" name="Header" x="0" y="0" width="390" height="138" />
+      </frame>
+      <frame id="3:3101" name="Page intro" x="0" y="138" width="390" height="399">
+        <text id="3:3102" name="Home  /  Doctors" x="24" y="48" width="342" height="21" />
+        <text id="3:3103" name="MEET YOUR CARE TEAM" x="24" y="93" width="342" height="18" />
+        <text id="3:3104" name="Experienced minds.
+Compassionate people." x="24" y="135" width="342" height="120" />
+        <text id="3:3105" name="Find a specialist who listens, understands and hel" x="24" y="279" width="342" height="72" />
+      </frame>
+      <frame id="3:3106" name="Doctor directory" x="0" y="537" width="390" height="4487">
+        <frame id="3:3107" name="Split · Doctor search" x="24" y="48" width="342" height="393">
+          <instance id="3:3108" name="Input field" x="24" y="24" width="294" height="133" />
+          <instance id="3:3109" name="Input field" x="24" y="181" width="294" height="109" />
+          <instance id="3:3110" name="Button" x="24" y="314" width="294" height="55" />
+        </frame>
+        <text id="3:3111" name="6 specialist profiles  ·  Sample directory" x="24" y="465" width="342" height="21" />
+        <frame id="3:3112" name="Grid · Doctor directory" x="24" y="510" width="342" height="3726">
+          <instance id="3:3113" name="Doctor card" x="0" y="0" width="342" height="601" />
+          <instance id="3:3114" name="Doctor card" x="0" y="625" width="342" height="601" />
+          <instance id="3:3115" name="Doctor card" x="0" y="1250" width="342" height="601" />
+          <instance id="3:3116" name="Doctor card" x="0" y="1875" width="342" height="601" />
+          <instance id="3:3117" name="Doctor card" x="0" y="2500" width="342" height="601" />
+          <instance id="3:3118" name="Doctor card" x="0" y="3125" width="342" height="601" />
+        </frame>
+        <frame id="3:3119" name="Actions · Directory pagination" x="24" y="4260" width="342" height="179">
+          <instance id="3:3120" name="Button" x="0" y="0" width="342" height="55" />
+          <text id="3:3121" name="Page 1 of 1" x="0" y="79" width="342" height="21" />
+          <instance id="3:3122" name="Button" x="0" y="124" width="342" height="55" />
+        </frame>
+      </frame>
+      <frame id="3:3123" name="Appointment CTA" x="0" y="5024" width="390" height="475">
+        <instance id="3:3124" name="Appointment CTA" x="0" y="0" width="390" height="475" />
+      </frame>
+      <frame id="3:3125" name="Footer" x="0" y="5499" width="390" height="749">
+        <instance id="3:3126" name="Footer" x="0" y="0" width="390" height="749" />
+      </frame>
+    </frame>
+    <frame id="3:3275" name="Appointment Booking · Tablet 768" x="6600" y="64" width="768" height="4432">
+      <frame id="3:3276" name="Header" x="0" y="0" width="768" height="141">
+        <instance id="3:3277" name="Header" x="0" y="0" width="768" height="141" />
+      </frame>
+      <frame id="3:3278" name="Page intro" x="0" y="141" width="768" height="375">
+        <text id="3:3279" name="Home  /  Appointment" x="32" y="56" width="704" height="21" />
+        <text id="3:3280" name="APPOINTMENTS" x="32" y="101" width="704" height="18" />
+        <text id="3:3281" name="Your next step
+towards better health." x="32" y="143" width="704" height="98" />
+        <text id="3:3282" name="Request an appointment with [Hospital Name]. Our c" x="32" y="265" width="704" height="54" />
+      </frame>
+      <frame id="3:3283" name="Appointment form" x="0" y="516" width="768" height="1965">
+        <frame id="3:3284" name="Split · Appointment booking" x="32" y="56" width="704" height="1853">
+          <instance id="3:3285" name="Appointment form · Desktop" x="0" y="0" width="704" height="1036" />
+          <frame id="3:3286" name="Appointment support" x="0" y="1060" width="704" height="793">
+            <instance id="3:3287" name="Emergency information" x="0" y="0" width="704" height="194" />
+            <frame id="3:3288" name="What happens next" x="0" y="218" width="704" height="371">
+              <text id="3:3289" name="A simpler path to care." x="28" y="28" width="648" height="36" />
+              <text id="3:3290" name="01  Share your preferences" x="28" y="88" width="648" height="21" />
+              <text id="3:3291" name="Choose the department, doctor and date that work f" x="28" y="133" width="648" height="24" />
+              <text id="3:3292" name="02  Hear from our team" x="28" y="181" width="648" height="21" />
+              <text id="3:3293" name="We will contact you at [Phone Number] to discuss a" x="28" y="226" width="648" height="24" />
+              <text id="3:3294" name="03  Visit with confidence" x="28" y="274" width="648" height="21" />
+              <text id="3:3295" name="Receive confirmation and any helpful preparation g" x="28" y="319" width="648" height="24" />
+            </frame>
+            <frame id="3:3296" name="Need appointment help?" x="0" y="613" width="704" height="180">
+              <text id="3:3297" name="Prefer to speak to someone?" x="28" y="28" width="648" height="36" />
+              <text id="3:3298" name="[Contact Number]
+[Email Address]
+[Working Hours]" x="28" y="80" width="648" height="72" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="3:3299" name="Booking guidance" x="0" y="2481" width="768" height="1481">
+        <text id="3:3300" name="APPOINTMENT REQUEST STATES" x="32" y="56" width="704" height="18" />
+        <text id="3:3301" name="Clear feedback at every step." x="32" y="98" width="704" height="51" />
+        <text id="3:3302" name="Presentation states · Validation → Review → Reques" x="32" y="173" width="704" height="48" />
+        <frame id="3:3303" name="Grid · Booking states" x="32" y="245" width="704" height="1180">
+          <instance id="3:3304" name="Appointment feedback" x="0" y="0" width="342" height="602" />
+          <instance id="3:3305" name="Appointment feedback" x="362" y="0" width="342" height="499" />
+          <instance id="3:3306" name="Appointment feedback" x="0" y="622" width="342" height="558" />
+        </frame>
+      </frame>
+      <frame id="3:3307" name="Footer" x="0" y="3962" width="768" height="470">
+        <instance id="3:3308" name="Footer" x="0" y="0" width="768" height="470" />
+      </frame>
+    </frame>
+    <frame id="3:3506" name="Appointment Booking · Mobile 390" x="7416" y="64" width="390" height="5931">
+      <frame id="3:3507" name="Header" x="0" y="0" width="390" height="138">
+        <instance id="3:3508" name="Header" x="0" y="0" width="390" height="138" />
+      </frame>
+      <frame id="3:3509" name="Page intro" x="0" y="138" width="390" height="399">
+        <text id="3:3510" name="Home  /  Appointment" x="24" y="48" width="342" height="21" />
+        <text id="3:3511" name="APPOINTMENTS" x="24" y="93" width="342" height="18" />
+        <text id="3:3512" name="Your next step
+towards better health." x="24" y="135" width="342" height="120" />
+        <text id="3:3513" name="Request an appointment with [Hospital Name]. Our c" x="24" y="279" width="342" height="72" />
+      </frame>
+      <frame id="3:3514" name="Appointment form" x="0" y="537" width="390" height="2566">
+        <frame id="3:3515" name="Split · Appointment booking" x="24" y="48" width="342" height="2470">
+          <instance id="3:3516" name="Appointment form · Desktop" x="0" y="0" width="342" height="1533" />
+          <frame id="3:3517" name="Appointment support" x="0" y="1557" width="342" height="913">
+            <instance id="3:3518" name="Emergency information" x="0" y="0" width="342" height="215" />
+            <frame id="3:3519" name="What happens next" x="0" y="239" width="342" height="440">
+              <text id="3:3520" name="A simpler path to care." x="28" y="28" width="286" height="33" />
+              <text id="3:3521" name="01  Share your preferences" x="28" y="85" width="286" height="21" />
+              <text id="3:3522" name="Choose the department, doctor and date that work f" x="28" y="130" width="286" height="48" />
+              <text id="3:3523" name="02  Hear from our team" x="28" y="202" width="286" height="21" />
+              <text id="3:3524" name="We will contact you at [Phone Number] to discuss a" x="28" y="247" width="286" height="48" />
+              <text id="3:3525" name="03  Visit with confidence" x="28" y="319" width="286" height="21" />
+              <text id="3:3526" name="Receive confirmation and any helpful preparation g" x="28" y="364" width="286" height="48" />
+            </frame>
+            <frame id="3:3527" name="Need appointment help?" x="0" y="703" width="342" height="210">
+              <text id="3:3528" name="Prefer to speak to someone?" x="28" y="28" width="286" height="66" />
+              <text id="3:3529" name="[Contact Number]
+[Email Address]
+[Working Hours]" x="28" y="110" width="286" height="72" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="3:3530" name="Booking guidance" x="0" y="3103" width="390" height="2079">
+        <text id="3:3531" name="APPOINTMENT REQUEST STATES" x="24" y="48" width="342" height="18" />
+        <text id="3:3532" name="Clear feedback at every step." x="24" y="90" width="342" height="90" />
+        <text id="3:3533" name="Presentation states · Validation → Review → Reques" x="24" y="204" width="342" height="96" />
+        <frame id="3:3534" name="Grid · Booking states" x="24" y="324" width="342" height="1707">
+          <instance id="3:3535" name="Appointment feedback" x="0" y="0" width="342" height="602" />
+          <instance id="3:3536" name="Appointment feedback" x="0" y="626" width="342" height="499" />
+          <instance id="3:3537" name="Appointment feedback" x="0" y="1149" width="342" height="558" />
+        </frame>
+      </frame>
+      <frame id="3:3538" name="Footer" x="0" y="5182" width="390" height="749">
+        <instance id="3:3539" name="Footer" x="0" y="0" width="390" height="749" />
+      </frame>
+    </frame>
+    <frame id="3:3738" name="Facilities · Tablet 768" x="8240" y="64" width="768" height="4752">
+      <frame id="3:3739" name="Header" x="0" y="0" width="768" height="141">
+        <instance id="3:3740" name="Header" x="0" y="0" width="768" height="141" />
+      </frame>
+      <frame id="3:3741" name="Page intro" x="0" y="141" width="768" height="375">
+        <text id="3:3742" name="Home  /  Facilities" x="32" y="56" width="704" height="21" />
+        <text id="3:3743" name="SPACES DESIGNED FOR CARE" x="32" y="101" width="704" height="18" />
+        <text id="3:3744" name="Advanced facilities.
+A reassuring environment." x="32" y="143" width="704" height="98" />
+        <text id="3:3745" name="Discover thoughtfully designed spaces that support" x="32" y="265" width="704" height="54" />
+      </frame>
+      <frame id="3:3746" name="Infrastructure hero" x="0" y="516" width="768" height="914">
+        <frame id="3:3747" name="Split · Advanced diagnostics" x="32" y="56" width="704" height="802">
+          <frame id="3:3748" name="Diagnostic suite" x="0" y="0" width="704" height="460">
+            <rounded-rectangle id="3:3749" name="[Hospital Image] · Diagnostic suite" x="0" y="0" width="704" height="460" />
+          </frame>
+          <frame id="3:3750" name="Technology introduction" x="0" y="484" width="704" height="318">
+            <text id="3:3751" name="TECHNOLOGY WITH PURPOSE" x="0" y="0" width="704" height="18" />
+            <text id="3:3752" name="Equipped for care.
+Designed for people." x="0" y="42" width="704" height="102" />
+            <text id="3:3753" name="[Facilities Introduction] · Modern equipment and c" x="0" y="168" width="704" height="54" />
+            <text id="3:3754" name="[Equipment Name]
+[Technology or Facility Highlight" x="0" y="246" width="704" height="72" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="3:3755" name="Facility grid" x="0" y="1430" width="768" height="1352">
+        <text id="3:3756" name="OUR FACILITIES" x="32" y="56" width="704" height="18" />
+        <text id="3:3757" name="Everything around your wellbeing." x="32" y="98" width="704" height="51" />
+        <text id="3:3758" name="Replace the sample facility descriptions with serv" x="32" y="173" width="704" height="27" />
+        <frame id="3:3759" name="Grid · Hospital facilities" x="32" y="224" width="704" height="1072">
+          <instance id="3:3760" name="Information card" x="0" y="0" width="342" height="253" />
+          <instance id="3:3761" name="Information card" x="362" y="0" width="342" height="253" />
+          <instance id="3:3762" name="Information card" x="0" y="273" width="342" height="253" />
+          <instance id="3:3763" name="Information card" x="362" y="273" width="342" height="253" />
+          <instance id="3:3764" name="Information card" x="0" y="546" width="342" height="253" />
+          <instance id="3:3765" name="Information card" x="362" y="546" width="342" height="253" />
+          <instance id="3:3766" name="Information card" x="0" y="819" width="342" height="253" />
+        </frame>
+      </frame>
+      <frame id="3:3767" name="Infrastructure gallery" x="0" y="2782" width="768" height="1145">
+        <text id="3:3768" name="A CLOSER LOOK" x="32" y="56" width="704" height="18" />
+        <text id="3:3769" name="Spaces that support better care." x="32" y="98" width="704" height="51" />
+        <text id="3:3770" name="[Hospital Image] · Replace all demonstration photo" x="32" y="173" width="704" height="54" />
+        <frame id="3:3771" name="Grid · Infrastructure photographs" x="32" y="251" width="704" height="838">
+          <frame id="3:3772" name="[Hospital Reception]" x="0" y="0" width="342" height="409">
+            <rounded-rectangle id="3:3773" name="[Hospital Image] · [Hospital Reception]" x="0" y="0" width="342" height="320" />
+            <text id="3:3774" name="[Hospital Reception]" x="0" y="336" width="342" height="36" />
+            <text id="3:3775" name="[Facility Description]" x="0" y="388" width="342" height="21" />
+          </frame>
+          <frame id="3:3776" name="[Patient Room]" x="362" y="0" width="342" height="409">
+            <rounded-rectangle id="3:3777" name="[Hospital Image] · [Patient Room]" x="0" y="0" width="342" height="320" />
+            <text id="3:3778" name="[Patient Room]" x="0" y="336" width="342" height="36" />
+            <text id="3:3779" name="[Facility Description]" x="0" y="388" width="342" height="21" />
+          </frame>
+          <frame id="3:3780" name="[Diagnostic Centre]" x="0" y="429" width="342" height="409">
+            <rounded-rectangle id="3:3781" name="[Hospital Image] · [Diagnostic Centre]" x="0" y="0" width="342" height="320" />
+            <text id="3:3782" name="[Diagnostic Centre]" x="0" y="336" width="342" height="36" />
+            <text id="3:3783" name="[Facility Description]" x="0" y="388" width="342" height="21" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="3:3784" name="Appointment CTA" x="0" y="3927" width="768" height="355">
+        <instance id="3:3785" name="Appointment CTA" x="0" y="0" width="768" height="355" />
+      </frame>
+      <frame id="3:3786" name="Footer" x="0" y="4282" width="768" height="470">
+        <instance id="3:3787" name="Footer" x="0" y="0" width="768" height="470" />
+      </frame>
+    </frame>
+    <frame id="3:3882" name="Facilities · Mobile 390" x="9056" y="64" width="390" height="6274">
+      <frame id="3:3883" name="Header" x="0" y="0" width="390" height="138">
+        <instance id="3:3884" name="Header" x="0" y="0" width="390" height="138" />
+      </frame>
+      <frame id="3:3885" name="Page intro" x="0" y="138" width="390" height="399">
+        <text id="3:3886" name="Home  /  Facilities" x="24" y="48" width="342" height="21" />
+        <text id="3:3887" name="SPACES DESIGNED FOR CARE" x="24" y="93" width="342" height="18" />
+        <text id="3:3888" name="Advanced facilities.
+A reassuring environment." x="24" y="135" width="342" height="120" />
+        <text id="3:3889" name="Discover thoughtfully designed spaces that support" x="24" y="279" width="342" height="72" />
+      </frame>
+      <frame id="3:3890" name="Infrastructure hero" x="0" y="537" width="390" height="744">
+        <frame id="3:3891" name="Split · Advanced diagnostics" x="24" y="48" width="342" height="648">
+          <frame id="3:3892" name="Diagnostic suite" x="0" y="0" width="342" height="300">
+            <rounded-rectangle id="3:3893" name="[Hospital Image] · Diagnostic suite" x="0" y="0" width="342" height="300" />
+          </frame>
+          <frame id="3:3894" name="Technology introduction" x="0" y="324" width="342" height="324">
+            <text id="3:3895" name="TECHNOLOGY WITH PURPOSE" x="0" y="0" width="342" height="18" />
+            <text id="3:3896" name="Equipped for care.
+Designed for people." x="0" y="42" width="342" height="90" />
+            <text id="3:3897" name="[Facilities Introduction] · Modern equipment and c" x="0" y="156" width="342" height="72" />
+            <text id="3:3898" name="[Equipment Name]
+[Technology or Facility Highlight" x="0" y="252" width="342" height="72" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="3:3899" name="Facility grid" x="0" y="1281" width="390" height="2239">
+        <text id="3:3900" name="OUR FACILITIES" x="24" y="48" width="342" height="18" />
+        <text id="3:3901" name="Everything around your wellbeing." x="24" y="90" width="342" height="90" />
+        <text id="3:3902" name="Replace the sample facility descriptions with serv" x="24" y="204" width="342" height="48" />
+        <frame id="3:3903" name="Grid · Hospital facilities" x="24" y="276" width="342" height="1915">
+          <instance id="3:3904" name="Information card" x="0" y="0" width="342" height="253" />
+          <instance id="3:3905" name="Information card" x="0" y="277" width="342" height="253" />
+          <instance id="3:3906" name="Information card" x="0" y="554" width="342" height="253" />
+          <instance id="3:3907" name="Information card" x="0" y="831" width="342" height="253" />
+          <instance id="3:3908" name="Information card" x="0" y="1108" width="342" height="253" />
+          <instance id="3:3909" name="Information card" x="0" y="1385" width="342" height="253" />
+          <instance id="3:3910" name="Information card" x="0" y="1662" width="342" height="253" />
+        </frame>
+      </frame>
+      <frame id="3:3911" name="Infrastructure gallery" x="0" y="3520" width="390" height="1530">
+        <text id="3:3912" name="A CLOSER LOOK" x="24" y="48" width="342" height="18" />
+        <text id="3:3913" name="Spaces that support better care." x="24" y="90" width="342" height="90" />
+        <text id="3:3914" name="[Hospital Image] · Replace all demonstration photo" x="24" y="204" width="342" height="48" />
+        <frame id="3:3915" name="Grid · Infrastructure photographs" x="24" y="276" width="342" height="1206">
+          <frame id="3:3916" name="[Hospital Reception]" x="0" y="0" width="342" height="386">
+            <rounded-rectangle id="3:3917" name="[Hospital Image] · [Hospital Reception]" x="0" y="0" width="342" height="300" />
+            <text id="3:3918" name="[Hospital Reception]" x="0" y="316" width="342" height="33" />
+            <text id="3:3919" name="[Facility Description]" x="0" y="365" width="342" height="21" />
+          </frame>
+          <frame id="3:3920" name="[Patient Room]" x="0" y="410" width="342" height="386">
+            <rounded-rectangle id="3:3921" name="[Hospital Image] · [Patient Room]" x="0" y="0" width="342" height="300" />
+            <text id="3:3922" name="[Patient Room]" x="0" y="316" width="342" height="33" />
+            <text id="3:3923" name="[Facility Description]" x="0" y="365" width="342" height="21" />
+          </frame>
+          <frame id="3:3924" name="[Diagnostic Centre]" x="0" y="820" width="342" height="386">
+            <rounded-rectangle id="3:3925" name="[Hospital Image] · [Diagnostic Centre]" x="0" y="0" width="342" height="300" />
+            <text id="3:3926" name="[Diagnostic Centre]" x="0" y="316" width="342" height="33" />
+            <text id="3:3927" name="[Facility Description]" x="0" y="365" width="342" height="21" />
+          </frame>
+        </frame>
+      </frame>
+      <frame id="3:3928" name="Appointment CTA" x="0" y="5050" width="390" height="475">
+        <instance id="3:3929" name="Appointment CTA" x="0" y="0" width="390" height="475" />
+      </frame>
+      <frame id="3:3930" name="Footer" x="0" y="5525" width="390" height="749">
+        <instance id="3:3931" name="Footer" x="0" y="0" width="390" height="749" />
+      </frame>
+    </frame>
+    <frame id="3:4024" name="Contact · Tablet 768" x="9880" y="64" width="768" height="3251">
+      <frame id="3:4025" name="Header" x="0" y="0" width="768" height="141">
+        <instance id="3:4026" name="Header" x="0" y="0" width="768" height="141" />
+      </frame>
+      <frame id="3:4027" name="Page intro" x="0" y="141" width="768" height="375">
+        <text id="3:4028" name="Home  /  Contact" x="32" y="56" width="704" height="21" />
+        <text id="3:4029" name="WE ARE HERE TO HELP" x="32" y="101" width="704" height="18" />
+        <text id="3:4030" name="Let’s make care
+easier to reach." x="32" y="143" width="704" height="98" />
+        <text id="3:4031" name="Connect with [Hospital Name] for appointments, gen" x="32" y="265" width="704" height="54" />
+      </frame>
+      <frame id="3:4032" name="Contact details" x="0" y="516" width="768" height="590">
+        <frame id="3:4033" name="Grid · Contact information" x="32" y="56" width="704" height="478">
+          <instance id="3:4034" name="Information card" x="0" y="0" width="342" height="229" />
+          <instance id="3:4035" name="Information card" x="362" y="0" width="342" height="229" />
+          <instance id="3:4036" name="Information card" x="0" y="249" width="342" height="229" />
+        </frame>
+      </frame>
+      <frame id="3:4037" name="Contact form and map" x="0" y="1106" width="768" height="1675">
+        <frame id="3:4038" name="Split · Contact and directions" x="32" y="56" width="704" height="1563">
+          <frame id="3:4039" name="Directions and support" x="0" y="0" width="704" height="678">
+            <text id="3:4040" name="FIND YOUR WAY" x="0" y="0" width="704" height="18" />
+            <text id="3:4041" name="We look forward to welcoming you." x="0" y="42" width="704" height="51" />
+            <text id="3:4042" name="[Directions to Hospital] · Add parking, public tra" x="0" y="117" width="704" height="54" />
+            <frame id="3:4043" name="[Map Embed Placeholder]" x="0" y="195" width="704" height="324">
+              <text id="3:4044" name="⌖" x="32" y="32" width="640" height="49" />
+              <text id="3:4045" name="[Hospital Location Map]" x="32" y="105" width="640" height="36" />
+              <text id="3:4046" name="[Hospital Address]
+Replace with the hospital’s map" x="32" y="165" width="640" height="48" />
+              <instance id="3:4047" name="Button" x="32" y="237" width="640" height="55" />
+            </frame>
+            <text id="3:4048" name="[Working Hours]
+[Contact Number] · [Email Address]" x="0" y="543" width="704" height="48" />
+            <text id="3:4049" name="CONNECT WITH US" x="0" y="615" width="704" height="18" />
+            <text id="3:4050" name="Facebook  ↗    Instagram  ↗    LinkedIn  ↗" x="0" y="657" width="704" height="21" />
+          </frame>
+          <instance id="3:4051" name="Contact form · Desktop" x="0" y="702" width="704" height="861" />
+        </frame>
+      </frame>
+      <frame id="3:4052" name="Footer" x="0" y="2781" width="768" height="470">
+        <instance id="3:4053" name="Footer" x="0" y="0" width="768" height="470" />
+      </frame>
+    </frame>
+    <frame id="3:4175" name="Contact · Mobile 390" x="10696" y="64" width="390" height="3807">
+      <frame id="3:4176" name="Header" x="0" y="0" width="390" height="138">
+        <instance id="3:4177" name="Header" x="0" y="0" width="390" height="138" />
+      </frame>
+      <frame id="3:4178" name="Page intro" x="0" y="138" width="390" height="359">
+        <text id="3:4179" name="Home  /  Contact" x="24" y="48" width="342" height="21" />
+        <text id="3:4180" name="WE ARE HERE TO HELP" x="24" y="93" width="342" height="18" />
+        <text id="3:4181" name="Let’s make care
+easier to reach." x="24" y="135" width="342" height="80" />
+        <text id="3:4182" name="Connect with [Hospital Name] for appointments, gen" x="24" y="239" width="342" height="72" />
+      </frame>
+      <frame id="3:4183" name="Contact details" x="0" y="497" width="390" height="831">
+        <frame id="3:4184" name="Grid · Contact information" x="24" y="48" width="342" height="735">
+          <instance id="3:4185" name="Information card" x="0" y="0" width="342" height="229" />
+          <instance id="3:4186" name="Information card" x="0" y="253" width="342" height="229" />
+          <instance id="3:4187" name="Information card" x="0" y="506" width="342" height="229" />
+        </frame>
+      </frame>
+      <frame id="3:4188" name="Contact form and map" x="0" y="1328" width="390" height="1730">
+        <frame id="3:4189" name="Split · Contact and directions" x="24" y="48" width="342" height="1634">
+          <frame id="3:4190" name="Directions and support" x="0" y="0" width="342" height="723">
+            <text id="3:4191" name="FIND YOUR WAY" x="0" y="0" width="342" height="18" />
+            <text id="3:4192" name="We look forward to welcoming you." x="0" y="42" width="342" height="90" />
+            <text id="3:4193" name="[Directions to Hospital] · Add parking, public tra" x="0" y="156" width="342" height="48" />
+            <frame id="3:4194" name="[Map Embed Placeholder]" x="0" y="228" width="342" height="336">
+              <text id="3:4195" name="⌖" x="32" y="32" width="278" height="40" />
+              <text id="3:4196" name="[Hospital Location Map]" x="32" y="96" width="278" height="33" />
+              <text id="3:4197" name="[Hospital Address]
+Replace with the hospital’s map" x="32" y="153" width="278" height="72" />
+              <instance id="3:4198" name="Button" x="32" y="249" width="278" height="55" />
+            </frame>
+            <text id="3:4199" name="[Working Hours]
+[Contact Number] · [Email Address]" x="0" y="588" width="342" height="48" />
+            <text id="3:4200" name="CONNECT WITH US" x="0" y="660" width="342" height="18" />
+            <text id="3:4201" name="Facebook  ↗    Instagram  ↗    LinkedIn  ↗" x="0" y="702" width="342" height="21" />
+          </frame>
+          <instance id="3:4202" name="Contact form · Desktop" x="0" y="747" width="342" height="887" />
+        </frame>
+      </frame>
+      <frame id="3:4203" name="Footer" x="0" y="3058" width="390" height="749">
+        <instance id="3:4204" name="Footer" x="0" y="0" width="390" height="749" />
+      </frame>
+    </frame>
+    <frame id="10:2495" name="Login credentials · Tablet 768" x="11520" y="64" width="768" height="1024">
+      <frame id="10:2496" name="Subtle healthcare accent" x="614.400390625" y="716.7998046875" width="32" height="32" />
+      <frame id="10:2499" name="Subtle healthcare accent" x="145.9199981689453" y="307.20001220703125" width="32" height="32" />
+      <ellipse id="10:2502" name="Mint accent" x="538" y="794" width="480" height="480" />
+      <ellipse id="10:2503" name="Sky accent" x="-140" y="-260" width="560" height="560" />
+      <frame id="10:2504" name="Centred login card" x="124" y="155" width="520" height="669">
+        <instance id="10:2505" name="Login card · Default" x="0" y="0" width="520" height="669" />
+      </frame>
+      <frame id="10:2506" name="Copyright" x="124" y="848" width="520" height="21">
+        <text id="10:2507" name="Editable hospital copyright" x="0" y="0" width="520" height="21" />
+      </frame>
+    </frame>
+    <frame id="10:2544" name="Login credentials · Mobile 390" x="12336" y="64" width="390" height="944">
+      <ellipse id="10:2545" name="Mint accent" x="290" y="814" width="220" height="220" />
+      <ellipse id="10:2546" name="Sky accent" x="-150" y="-150" width="260" height="260" />
+      <frame id="10:2547" name="Centred login card" x="24" y="55.5" width="342" height="788">
+        <instance id="10:2548" name="Login card · Compact" x="0" y="0" width="342" height="788" />
+      </frame>
+      <frame id="10:2549" name="Copyright" x="24" y="867.5" width="342" height="21">
+        <text id="10:2550" name="Editable hospital copyright" x="0" y="0" width="342" height="21" />
+      </frame>
+    </frame>
+  </section>
+  <frame id="8:2047" name="Login · Desktop 1440" x="895" y="8119" width="1440" height="1236">
+    <frame id="8:2694" name="Subtle healthcare accent" x="1152" y="716.80078125" width="32" height="32" />
+    <frame id="8:2691" name="Subtle healthcare accent" x="273.5999755859375" y="307.19921875" width="32" height="32" />
+    <ellipse id="8:2690" name="Mint accent" x="1210" y="1006" width="480" height="480" />
+    <ellipse id="8:2689" name="Sky accent" x="-140" y="-260" width="560" height="560" />
+    <frame id="8:2048" name="Centred login card" x="460" y="261" width="520" height="669">
+      <instance id="8:2651" name="Login card · Default" x="0" y="0" width="520" height="669" />
+    </frame>
+    <frame id="8:2049" name="Copyright" x="460" y="954" width="520" height="21">
+      <text id="8:2688" name="Editable hospital copyright" x="0" y="0" width="520" height="21" />
+    </frame>
+  </frame>
+  <frame id="8:2050" name="Login · Tablet 768" x="2375" y="8119" width="768" height="1236">
+    <frame id="8:2740" name="Subtle healthcare accent" x="614.39990234375" y="716.80078125" width="32" height="32" />
+    <frame id="8:2737" name="Subtle healthcare accent" x="145.9200439453125" y="307.19921875" width="32" height="32" />
+    <ellipse id="8:2736" name="Mint accent" x="538" y="1006" width="480" height="480" />
+    <ellipse id="8:2735" name="Sky accent" x="-140" y="-260" width="560" height="560" />
+    <frame id="8:2051" name="Centred login card" x="124" y="261" width="520" height="669">
+      <instance id="8:2697" name="Login card · Default" x="0" y="0" width="520" height="669" />
+    </frame>
+    <frame id="8:2052" name="Copyright" x="124" y="954" width="520" height="21">
+      <text id="8:2734" name="Editable hospital copyright" x="0" y="0" width="520" height="21" />
+    </frame>
+  </frame>
+  <frame id="8:2053" name="Login · Mobile 390" x="3183" y="8119" width="390" height="1139">
+    <ellipse id="8:2782" name="Mint accent" x="290" y="1009" width="220" height="220" />
+    <ellipse id="8:2781" name="Sky accent" x="-150" y="-150" width="260" height="260" />
+    <frame id="8:2054" name="Centred login card" x="24" y="153" width="342" height="788">
+      <instance id="8:2743" name="Login card · Compact" x="0" y="0" width="342" height="788" />
+    </frame>
+    <frame id="8:2055" name="Copyright" x="24" y="965" width="342" height="21">
+      <text id="8:2780" name="Editable hospital copyright" x="0" y="0" width="342" height="21" />
+    </frame>
+  </frame>
+  <frame id="8:2056" name="Login · Input focused" x="3613" y="8119" width="1440" height="1236">
+    <frame id="8:2829" name="Subtle healthcare accent" x="1152" y="716.80078125" width="32" height="32" />
+    <frame id="8:2826" name="Subtle healthcare accent" x="273.599609375" y="307.19921875" width="32" height="32" />
+    <ellipse id="8:2825" name="Mint accent" x="1210" y="1006" width="480" height="480" />
+    <ellipse id="8:2824" name="Sky accent" x="-140" y="-260" width="560" height="560" />
+    <frame id="8:2057" name="Centred login card" x="460" y="260" width="520" height="671">
+      <instance id="8:2783" name="Login card · Focused" x="0" y="0" width="520" height="671" />
+    </frame>
+    <frame id="8:2058" name="Copyright" x="460" y="955" width="520" height="21">
+      <text id="8:2823" name="Editable hospital copyright" x="0" y="0" width="520" height="21" />
+    </frame>
+  </frame>
+  <frame id="8:2059" name="Login · Password visible" x="5093" y="8119" width="1440" height="1236">
+    <frame id="8:2874" name="Subtle healthcare accent" x="1152" y="716.80078125" width="32" height="32" />
+    <frame id="8:2871" name="Subtle healthcare accent" x="273.599609375" y="307.19921875" width="32" height="32" />
+    <ellipse id="8:2870" name="Mint accent" x="1210" y="1006" width="480" height="480" />
+    <ellipse id="8:2869" name="Sky accent" x="-140" y="-260" width="560" height="560" />
+    <frame id="8:2060" name="Centred login card" x="460" y="261" width="520" height="669">
+      <instance id="8:2832" name="Login card · Visible" x="0" y="0" width="520" height="669" />
+    </frame>
+    <frame id="8:2061" name="Copyright" x="460" y="954" width="520" height="21">
+      <text id="8:2868" name="Editable hospital copyright" x="0" y="0" width="520" height="21" />
+    </frame>
+  </frame>
+  <frame id="8:2062" name="Login · Invalid credentials" x="6573" y="8119" width="1440" height="1236">
+    <frame id="8:2929" name="Subtle healthcare accent" x="1152" y="716.80078125" width="32" height="32" />
+    <frame id="8:2926" name="Subtle healthcare accent" x="273.599609375" y="307.19921875" width="32" height="32" />
+    <ellipse id="8:2925" name="Mint accent" x="1210" y="1006" width="480" height="480" />
+    <ellipse id="8:2924" name="Sky accent" x="-140" y="-260" width="560" height="560" />
+    <frame id="8:2063" name="Centred login card" x="460" y="199.5" width="520" height="792">
+      <instance id="8:2877" name="Login card · Invalid" x="0" y="0" width="520" height="792" />
+    </frame>
+    <frame id="8:2064" name="Copyright" x="460" y="1015.5" width="520" height="21">
+      <text id="8:2923" name="Editable hospital copyright" x="0" y="0" width="520" height="21" />
+    </frame>
+  </frame>
+  <frame id="8:2065" name="Login · Required fields" x="8053" y="8119" width="1440" height="1236">
+    <frame id="8:2984" name="Subtle healthcare accent" x="1152" y="716.80078125" width="32" height="32" />
+    <frame id="8:2981" name="Subtle healthcare accent" x="273.599609375" y="307.19921875" width="32" height="32" />
+    <ellipse id="8:2980" name="Mint accent" x="1210" y="1006" width="480" height="480" />
+    <ellipse id="8:2979" name="Sky accent" x="-140" y="-260" width="560" height="560" />
+    <frame id="8:2066" name="Centred login card" x="460" y="186.5" width="520" height="818">
+      <instance id="8:2932" name="Login card · Required" x="0" y="0" width="520" height="818" />
+    </frame>
+    <frame id="8:2067" name="Copyright" x="460" y="1028.5" width="520" height="21">
+      <text id="8:2978" name="Editable hospital copyright" x="0" y="0" width="520" height="21" />
+    </frame>
+  </frame>
+  <frame id="8:2068" name="Login · Successful sign in" x="9533" y="8119" width="1440" height="1236">
+    <frame id="8:3015" name="Subtle healthcare accent" x="1152" y="716.80078125" width="32" height="32" />
+    <frame id="8:3012" name="Subtle healthcare accent" x="273.599609375" y="307.19921875" width="32" height="32" />
+    <ellipse id="8:3011" name="Mint accent" x="1210" y="1006" width="480" height="480" />
+    <ellipse id="8:3010" name="Sky accent" x="-140" y="-260" width="560" height="560" />
+    <frame id="8:2069" name="Centred login card" x="460" y="317" width="520" height="557">
+      <instance id="8:2987" name="Login card · Success" x="0" y="0" width="520" height="557" />
+    </frame>
+    <frame id="8:2070" name="Copyright" x="460" y="898" width="520" height="21">
+      <text id="8:3009" name="Editable hospital copyright" x="0" y="0" width="520" height="21" />
+    </frame>
+  </frame>
+  <frame id="8:2071" name="Login · Forgot password" x="11013" y="8119" width="1440" height="1236">
+    <frame id="8:3043" name="Subtle healthcare accent" x="1152" y="716.80078125" width="32" height="32" />
+    <frame id="8:3040" name="Subtle healthcare accent" x="273.599609375" y="307.19921875" width="32" height="32" />
+    <ellipse id="8:3039" name="Mint accent" x="1210" y="1006" width="480" height="480" />
+    <ellipse id="8:3038" name="Sky accent" x="-140" y="-260" width="560" height="560" />
+    <frame id="8:2072" name="Centred login card" x="460" y="300" width="520" height="591">
+      <instance id="8:3018" name="Login card · Forgot" x="0" y="0" width="520" height="591" />
+    </frame>
+    <frame id="8:2073" name="Copyright" x="460" y="915" width="520" height="21">
+      <text id="8:3037" name="Editable hospital copyright" x="0" y="0" width="520" height="21" />
+    </frame>
+  </frame>
+</canvas>
